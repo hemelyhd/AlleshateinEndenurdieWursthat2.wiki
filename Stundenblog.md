@@ -1,7 +1,11 @@
                           Stundenblog - Alles hat ein Ende nur die Wurst hat zwei
 
+[1. Schritt 1] (#1)
+
+
 <details>
 <summary>27.11.2018:</summary>
+### <a name="1"></a>Schritt 1:
 
 In der ersten Stunde des neuen Halbjahresprojektes überlegten wir uns zunächst, ob wir ein komplett neues Spiel oder eine Fortsetzung unseres alten Spiels („Star Wurst - Es geht um die Wurst“) programmieren sollten. Wir entschieden uns schließlich für einen zweiten Teil unseres alten Projektes aus folgenden Gründen: auf der einen Seite war für uns klar, dass wir weiterhin auf Greenfoot arbeiten möchten, da wir das angelernte Wissen jetzt richtig nutzen und noch erweitern können. Auf der anderen Seite hatten wir schon grobe Ideen für eine Weiterführung und wollten diese auch verwirklichen.
 Es stand fest, dass wir eine Art Jump & run programmieren wollten.
