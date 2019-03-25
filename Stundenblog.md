@@ -1,11 +1,11 @@
                           Stundenblog - Alles hat ein Ende nur die Wurst hat zwei
 
-[1. Schritt 1] (#1)
+[1. Schritt 1](#1)
 
 
 <details>
 <summary>27.11.2018:</summary>
-### <a name="1"></a>Schritt 1:
+<a name="1"></a>Schritt 1:
 
 In der ersten Stunde des neuen Halbjahresprojektes überlegten wir uns zunächst, ob wir ein komplett neues Spiel oder eine Fortsetzung unseres alten Spiels („Star Wurst - Es geht um die Wurst“) programmieren sollten. Wir entschieden uns schließlich für einen zweiten Teil unseres alten Projektes aus folgenden Gründen: auf der einen Seite war für uns klar, dass wir weiterhin auf Greenfoot arbeiten möchten, da wir das angelernte Wissen jetzt richtig nutzen und noch erweitern können. Auf der anderen Seite hatten wir schon grobe Ideen für eine Weiterführung und wollten diese auch verwirklichen.
 Es stand fest, dass wir eine Art Jump & run programmieren wollten.
@@ -43,6 +43,8 @@ In dieser Stunde haben wir damit begonnen, die grundlegende Steuerung unseres He
 
 Das Ziel der heutigen Stunde bestand in der weiteren Planung des Spielablaufs. Wir haben uns für eine Art Parcour entschlossen, auf dem der Held mit Sprüngen auf die Fliesen die obere rechte Ecke erreichen muss. Dort soll dann ein Teller sein mit einer Wurst. Wir haben also den Teller aus dem alten Spiel genommen und ihn in die Ecke festgesetzt, genauso wie die Wurst. Natürlich haben wir dafür auch wieder eine Größe eingestellt, die passend war. 
 Daraufhin haben wir die Fliesen mit paint zurechtgeschnitten, sodass nur ein Ausschnitt des Bildes aus dem Imternet zu sehen war.
+
+<a name="1"></a>Schritt 1:
 
 **15.01.2019:**
 
