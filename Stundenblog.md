@@ -82,26 +82,55 @@ In dieser Stunde haben wir damit begonnen, die grundlegende Steuerung unseres He
 
 </details>
 
+<details>
+<summary>08.01.2019:</summary>
+
 **08.01.2019:**
 
 Das Ziel der heutigen Stunde bestand in der weiteren Planung des Spielablaufs. Wir haben uns für eine Art Parcour entschlossen, auf dem der Held mit Sprüngen auf die Fliesen die obere rechte Ecke erreichen muss. Dort soll dann ein Teller sein mit einer Wurst. Wir haben also den Teller aus dem alten Spiel genommen und ihn in die Ecke festgesetzt, genauso wie die Wurst. Natürlich haben wir dafür auch wieder eine Größe eingestellt, die passend war. 
 Daraufhin haben wir die Fliesen mit paint zurechtgeschnitten, sodass nur ein Ausschnitt des Bildes aus dem Imternet zu sehen war.
 
+</details>
+
+<details>
+<summary>15.01.2019:</summary>
+
 **15.01.2019:**
 
 Diese Arbeitsphase haben wir dafür genutzt, den groben Aufbau und Anreihung der Fliesen zu planen. Wir haben alle Fliesen in die Spieloberfläche gezogen, sodass die Steine zwar nicht festgesetzt haben, aber sehen konnten, wie die Struktur sein soll. Zuerst planten wir einen dreischichtigen Parcour, also mit drei Ebenen, aber da der Held trotz seine Größe immernoch springen können muss, war klar, dass es nur zwei Etagen geben kann, sodass der Ebenenabstand vergrößert ist. Also haben wir ein paar Stufen eingebaut und mehrere Löcher zwischen den Fliesen, wo der Held reinfallen kann. 
+
+</details>
+
+<details>
+<summary>21.01.2019:</summary>
 
 **21.01.2019:**
 
 In dieser Stunde mussten wir die Fliesen erneut anordnen, da in der letzten Arbeitsphase die Steine nur an die richtige Position gezogen worden sind, aber noch nicht in der Welt festgesetzt waren. Also strukturierten wir die Plattformen und speicherten jeden Standort. Dafür untersuchten wir jede einzelne Fliese nach den Koordinaten und schrieben eben diese in den Constructor der Welt.  Da diese Arbeit ziemlich aufwändig war, schafften wir es nicht, sie zu beenden. 
 
+</details>
+
+<details>
+<summary>22.01.2019:</summary>
+
 **22.01.2019:**
 
 Im Anschluss an den gestrigen Fortschritt, vervollständigten wir den Parcour mit den letzten Fliesen. Da wir jetzt unseren kompletten Aufbau nach unseren Wünschen errichtet haben, ging es nun darum, dass der Held auch springen kann. Die Programmierung haben wir uns wesentlich leichter vorgestellt, also haben wir angefangen aus mehreren Quellen Informationen zu gewinnen. Zunächst haben wir in dem Greenfootbuch nach einer passenden Erklärung gesucht. Tatsächlich gab es aber dort nur eine Seite, die auf ein gespeichertes Projekt im Greenfoot-Ordner verwies. Also  versuchten wir dieses dort zu finden, hatten aber keinen Erfolg. Aus diesem Grund googelten wir nach anderen Projekten, die auch das Konzept eines „Jump‘n Run“s verfolgten. Damit wurden wir zwar relativ schnell fündig, blickten aber nicht durch die Programmierung des Erstellers der Spiele. 
 
+</details>
+
+<details>
+<summary>25.01.2019:</summary>
+
 25.01.2019:
 
-Da wir im Informatikunterricht nicht mit den vorhandenen Materialien vorankamen, haben wir die Arbeit auf zu Hause verlegt. Dort offenbarte sich für uns aber das größte Problem: wir waren weder in der Lage mit unseren PCs und Laptops das Projekt zu öffnen, noch daran zu arbeiten. Für uns gestaltete sich das, als eins der größten Probleme, da wir nicht zu Hause weiterarbeiten konnten. Wir waren also darauf angewiesen alle recherchierten Sachen und Informationen beziehungsweise mögliche Lösungsvorschläge umständlich aufzuschreiben, um die dann in den Informatikstunden zu testen. Damit ging nicht nur enorm viel Zeit verloren, die wir zu Hause nur zu Recherchezwecken nutzen konnten, sondern auch direkte Testversuche waren so nicht möglich. Dennoch versuchten wir das beste daraus zu machen und arbeiteten so viele Möglichkeiten zu Hause aus, dass wir diese in der Schule direkt nacheinander testen konnten. In diesem Fall suchten wir also nach Möglichkeiten für einen Sprung des Heldens. 
+Da wir im Informatikunterricht nicht mit den vorhandenen Materialien vorankamen, haben wir die Arbeit auf zu Hause verlegt. Dort offenbarte sich für uns aber das größte Problem: wir waren weder in der Lage mit unseren PCs und Laptops das Projekt zu öffnen, noch daran zu arbeiten. Für uns gestaltete sich das, als eins der größten Probleme, da wir nicht zu Hause weiterarbeiten konnten. Wir waren also darauf angewiesen alle recherchierten Sachen und Informationen beziehungsweise mögliche Lösungsvorschläge umständlich aufzuschreiben, um die dann in den Informatikstunden zu testen. Damit ging nicht nur enorm viel Zeit verloren, die wir zu Hause nur zu Recherchezwecken nutzen konnten, sondern auch direkte Testversuche waren so nicht möglich. Dennoch versuchten wir das beste daraus zu machen und arbeiteten so viele Möglichkeiten zu Hause aus, dass wir diese in der Schule direkt nacheinander testen konnten. In diesem Fall suchten wir also nach Möglichkeiten für einen Sprung des 
+Heldens. 
+
+</details>
+
+<details>
+<summary>29.01.2019:</summary>
 
 **29.01.2019:**
 
@@ -110,10 +139,20 @@ Am Anfang dieser Stunde testeten wir also jegliche Möglichkeiten für einen Spr
 2. Wie kommt er dort wieder herunter? Nutzen wir dafür die tatsächliche Gravitation oder gibt es andere Möglichkeiten? 
 Nach mehreren Versuchen sprang der Held zwar nach oben, aber blieb an der Stelle dann stehen. Also haben wir den Fall ohne tatsächliche Gravitation programmiert, sodass der Held ohne physikalische Formeln wieder nach unten fällt, wobei der Sprung an sich viel zu schnell passierte. Die Zeit in der Luft war folglich also viel zu kurz und es wirkte, als würde der Held zu schnell nach unten gezogen werden. Also hatten wir das Modell des Sprunges, aber weder die Höhe, noch die Schnelligkeit war nach unseren Vorstellungen. 
 
+</details>
+
+<details>
+<summary>02.02.2019:</summary>
+
 02.02.2019: 
 
 Aus den Problemen der letzten Stunde, ergab sich, dass der Sprung optimiert werden muss. Es gab die Möglichkeit, dass der Held an sich einfach langsamer springt, dass er langsamer fällt oder für einem kurzen, nicht aktiv bemerkbaren Moment, in der Luft stehen bleibt. 
 Für letzteres dachten wir über eine Art timer nach, der den Held daran hindert, direkt nach seiner maximalen Flughöhe wieder zu fallen. 
+
+</details>
+
+<details>
+<summary>04.02.2019:</summary>
 
 **04.02.2019:**
 
@@ -124,6 +163,10 @@ Nach der ausgiebigen Planung prüften wir alle drei Möglichkeiten:
 
 Also haben wir den Sprung mithilfe des Timers optimiert und auch die Flughöhe variiert. Damit wirkte der Sprung wesentlich natürlicher und wir waren zufrieden mit der Steuerung.  
 
+</details>
+
+<details>
+<summary>12.02.2019:</summary>
 
 **12.02.2019:**
 
@@ -131,14 +174,25 @@ Da wir noch nicht zufrieden mit unserem Parcour waren und uns noch etwas dynamis
 In unserem Fall fing es entweder garnicht an sich zu bewegen oder flog über dan Spielrand nach oben oder nach unten heraus. 
 Nach mehrmaligen Versuchen bewegte sich zwar das Bällchen an der oberen Stelle, aber sobald es an unserem unteren Fixpunkt angekommen ist, blieb es stehen. Der Ablauf wurde also nur einmal angespielt. 
 
+</details>
+
+<details>
+<summary>19.02.2019:</summary>
+
 **19.02.2019:**
 
 Nach erneutem Recherchieren zu Hause, waren wir in dieser Stunde in der Lage, das Hackbällchen zu dem mehrfachen Durchlaufen der Programmierung zu bringen. Also hat sich das Hackbällchen endlich kontinuierlich von oben nach unten bewegt. In dieser Stunde war für uns auch wichtig, an welchen Stellen sich das Hack bewegt. Dabei mussten wir beachten, dass der Held genug Platz hat, sich zu bewegen, aber es auch von der Sprunghöhe schafft, auf die Plattform zu springen. Zusätzlich dazu müssten wir darauf achten, dass das Bällchen nur so hoch fliegt, dass der Kopf des Heldens, wenn er während der Bewegung darauf stehen bleibt, nicht die obere Spielkante berührt. Nach den vielen Einstellungen zu dieser Bewegung, war die Programmierung für das Hackbällchen letztendlich geschafft. 
 
 Unser nächster Schritt war die Programmierung, dass der Held auch wirklich auf den Plattformen stehen kann. 
 
+</details>
+
+<details>
+<summary>25.02.2019:</summary>
+
 **25.02.2019:**
 
+</details>
 **26.02.2019:**
 Kopf klebt an Fliese 
 **04.03.2019:**
