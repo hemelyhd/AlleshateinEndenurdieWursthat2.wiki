@@ -1,29 +1,65 @@
                           Stundenblog - Alles hat ein Ende nur die Wurst hat zwei
 
-[1. Schritt 1](#1)
+
+Arbeitsstunde| Datum 
+-------- | -------- 
+Eins  | [27.11.2018](#1)  
+Zwei | [03.11.2018](#2)   
+Drei| Links 
+Vier| Links 
+Fünf| 
+Sechs|
+Sieben|
+Acht|
+Neun|
+Zehn|
+Elf|
+Zwölf|
+Dreizehn|
+Vierzehn|
+Fünfzehn|
+Sechzehn |
+Siebzehn|
+Achtzehn|
+Neunzehn|
+Zwanzig|
+
+
+
 
 
 <details>
 <summary>27.11.2018:</summary>
-<a name="1"></a>Schritt 1:
+<a name="1"></a>Eins:
 
 In der ersten Stunde des neuen Halbjahresprojektes überlegten wir uns zunächst, ob wir ein komplett neues Spiel oder eine Fortsetzung unseres alten Spiels („Star Wurst - Es geht um die Wurst“) programmieren sollten. Wir entschieden uns schließlich für einen zweiten Teil unseres alten Projektes aus folgenden Gründen: auf der einen Seite war für uns klar, dass wir weiterhin auf Greenfoot arbeiten möchten, da wir das angelernte Wissen jetzt richtig nutzen und noch erweitern können. Auf der anderen Seite hatten wir schon grobe Ideen für eine Weiterführung und wollten diese auch verwirklichen.
 Es stand fest, dass wir eine Art Jump & run programmieren wollten.
 
 </details>
 
-**03.11.2018:**
+<details>
+<summary>03.11.2018:</summary>
+
+
 
 Die vorangegangenen skizzierten Vorstellungen haben wir in dieser Zeit verfeinert. Tatsächlich war uns der Titel „Alles hat ein Ende nur die Wurst hat zwei“ uns davor schon klar. Wir wollte unseren Stil beibehalten und haben so auch das zweite Projekt nach einem deutschen Sprichwort benannt. Zu diesem Namen haben wir uns auch folgende Geschichte ausgedacht, die als Basis für das Spiel gelten soll: Die vielen gespielten Würstchen aus unserem ersten Spiel fallen aus dem Weltraum auf die Erde und sollen dort mithilfe eines heroischen Aktivisten wieder in Tiere verwandelt werden. Unser Spielziel stand also fest.
+</details>
 
-**11.12.2018:**
+<details>
+<summary>11.12.2018:</summary>
+
+
 
 In dieser Stunde haben wir begonnen die Bestandteile des Spiels aufzulisten. Zusammenhängend damit ist auch die weitere Planung des Aussehens und des Aufbaus der Spieloberfläche wichtig geworden. Passend zu unserem Thema haben wir uns überlegt, das Spiel in Grautönen zu halten und in einem Schlachthaus stattfinden zu lassen. Auch die Plattformen , auf denen unser Held springt, sollten Fliesen sein, die solchen aus einem Schlachthaus ähneln. 
 Wir haben also passende Fliesen aus dem Internet gesucht: 
 
 -Bild von Fliesen- 
 
-**17.12.2018:**
+</details>
+
+<details>
+<summary>16.12.2018:</summary>
+
 
 Die heutige Aufgabe bestand darin, eine passende Heldenspielfigur zu finden. Für uns war wichtig, dass der Held aus dem grauen Hintergrund heraussticht. Also haben wir uns nach langer Suche für einen blauen Helden entschieden: 
 
@@ -35,16 +71,21 @@ Im Gegensatz zu unserem Helden, gestaltete sich die Hintergrundsuche wesentlich 
 
 Nachdem wir diesen Hintergrund auf unsere Spieloberfläche angepasst haben, hatten wir endlich ein erstes Bild von unserem neuen Spiel. 
 
-**18.12.2018:**
+</details>
+
+<details>
+<summary>18.12.2018:</summary>
+
+
 
 In dieser Stunde haben wir damit begonnen, die grundlegende Steuerung unseres Helden einzustellen, nachdem wir ihn in unser Spiel eingefügt haben. Außerdem stellten wir eine Größe ein, die zu unserer Spieloberfläche in diesem Zustand passte. Bewegen konnte sich der Held zum Ende dieser Stunde nur nach links und rechts auf der unteren Spielkante. Ein Problem eröffnete sich dabei: der Held guckt trotz der links-rechts- Bewegung nur in eine Richtung. Wir überlegten also wie wir dieses Problem umgehen können, sodass sich die Spielfigur in die jeweilige Richtung mitdreht. 
+
+</details>
 
 **08.01.2019:**
 
 Das Ziel der heutigen Stunde bestand in der weiteren Planung des Spielablaufs. Wir haben uns für eine Art Parcour entschlossen, auf dem der Held mit Sprüngen auf die Fliesen die obere rechte Ecke erreichen muss. Dort soll dann ein Teller sein mit einer Wurst. Wir haben also den Teller aus dem alten Spiel genommen und ihn in die Ecke festgesetzt, genauso wie die Wurst. Natürlich haben wir dafür auch wieder eine Größe eingestellt, die passend war. 
 Daraufhin haben wir die Fliesen mit paint zurechtgeschnitten, sodass nur ein Ausschnitt des Bildes aus dem Imternet zu sehen war.
-
-<a name="1"></a>Schritt 1:
 
 **15.01.2019:**
 
@@ -79,17 +120,22 @@ Für letzteres dachten wir über eine Art timer nach, der den Held daran hindert
 Nach der ausgiebigen Planung prüften wir alle drei Möglichkeiten: 
 * Dass der Held schneller hochspringt haben wir ausgeschlossen, da es die Figur nicht nur schwerer steuern                                   lässt, sondern auch zu unnäürlich aussehen lässt. 
 * Die Möglichkeit, dass der Held langsamer sinkt haben wir auch verworfen, weil die Umsetzung nich mit unserer derzeitigen Sprung- Programmierung vereinbar war und nicht funktioniert hat. 
-* Also blieb noch die letzte Problemlösung mithilfe eines Timers. 
+* Also blieb noch die letzte Problemlösung mithilfe eines Timers. Der Timer soll nach Möglichkeit starten wenn der Held springt und wenn er abgelaufen ist, dann fällt der Held. 
 
-Aus den Problemen 
-Sprung optimiert 
-Mit timer
-Tatsächlich haben wir die Flughöhe erhöht 
+Also haben wir den Sprung mithilfe des Timers optimiert und auch die Flughöhe variiert. Damit wirkte der Sprung wesentlich natürlicher und wir waren zufrieden mit der Steuerung.  
 
 
 **12.02.2019:**
 
+Da wir noch nicht zufrieden mit unserem Parcour waren und uns noch etwas dynamisches gefehlt hat, was sich konstant bewegt, haben wir uns in dieser Stunde genau darüber Gedanken gemacht. Wir entschieden uns für ein Hackbällchen, dass als bewegliche Plattform auch zum Raufspringen für den Helden geeignet ist. Auch hier war unser Ziel wieder leichter gesagt als getan. Unsere Probleme lagen zum einen darin, dass sich der Ball konstant nach oben und unten bewegen soll und an einer bestimmten Stelle (nicht am Spielrand) wieder umdrehen soll ohne dabei seine Blickrichtung zu ändern, sodass die flache Fläche immer nach oben gerichtet ist. Zum anderen soll sich das Hackbällche ohne aktive Betätigung bewegen und nicht stehen bleiben. 
+In unserem Fall fing es entweder garnicht an sich zu bewegen oder flog über dan Spielrand nach oben oder nach unten heraus. 
+Nach mehrmaligen Versuchen bewegte sich zwar das Bällchen an der oberen Stelle, aber sobald es an unserem unteren Fixpunkt angekommen ist, blieb es stehen. Der Ablauf wurde also nur einmal angespielt. 
+
 **19.02.2019:**
+
+Nach erneutem Recherchieren zu Hause, waren wir in dieser Stunde in der Lage, das Hackbällchen zu dem mehrfachen Durchlaufen der Programmierung zu bringen. Also hat sich das Hackbällchen endlich kontinuierlich von oben nach unten bewegt. In dieser Stunde war für uns auch wichtig, an welchen Stellen sich das Hack bewegt. Dabei mussten wir beachten, dass der Held genug Platz hat, sich zu bewegen, aber es auch von der Sprunghöhe schafft, auf die Plattform zu springen. Zusätzlich dazu müssten wir darauf achten, dass das Bällchen nur so hoch fliegt, dass der Kopf des Heldens, wenn er während der Bewegung darauf stehen bleibt, nicht die obere Spielkante berührt. Nach den vielen Einstellungen zu dieser Bewegung, war die Programmierung für das Hackbällchen letztendlich geschafft. 
+
+Unser nächster Schritt war die Programmierung, dass der Held auch wirklich auf den Plattformen stehen kann. 
 
 **25.02.2019:**
 
