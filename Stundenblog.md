@@ -37,10 +37,12 @@ Es stand fest, dass wir eine Art Jump & run programmieren wollten.
 
 </details>
 
+<a name="2"></a>Zwei:
+
 <details>
 <summary>03.11.2018:</summary>
 
-<a name="2"></a>Eins:
+
 
 Die vorangegangenen skizzierten Vorstellungen haben wir in dieser Zeit verfeinert. Tatsächlich war uns der Titel „Alles hat ein Ende nur die Wurst hat zwei“ uns davor schon klar. Wir wollte unseren Stil beibehalten und haben so auch das zweite Projekt nach einem deutschen Sprichwort benannt. Zu diesem Namen haben wir uns auch folgende Geschichte ausgedacht, die als Basis für das Spiel gelten soll: Die vielen gespielten Würstchen aus unserem ersten Spiel fallen aus dem Weltraum auf die Erde und sollen dort mithilfe eines heroischen Aktivisten wieder in Tiere verwandelt werden. Unser Spielziel stand also fest.
 </details>
