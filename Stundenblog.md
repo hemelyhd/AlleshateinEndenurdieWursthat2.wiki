@@ -57,7 +57,6 @@ Die vorangegangenen skizzierten Vorstellungen haben wir in dieser Zeit verfeiner
 In dieser Stunde haben wir begonnen die Bestandteile des Spiels aufzulisten. Zusammenhängend damit ist auch die weitere Planung des Aussehens und des Aufbaus der Spieloberfläche wichtig geworden. Passend zu unserem Thema haben wir uns überlegt, das Spiel in Grautönen zu halten und in einem Schlachthaus stattfinden zu lassen. Auch die Plattformen , auf denen unser Held springt, sollten Fliesen sein, die solchen aus einem Schlachthaus ähneln. 
 Wir haben also passende Fliesen aus dem Internet gesucht: 
 
--Bild von Fliesen- 
 
 </details>
 
@@ -67,13 +66,9 @@ Wir haben also passende Fliesen aus dem Internet gesucht:
 <summary>17.12.2018:</summary>
 
 
-Die heutige Aufgabe bestand darin, eine passende Heldenspielfigur zu finden. Für uns war wichtig, dass der Held aus dem grauen Hintergrund heraussticht. Also haben wir uns nach langer Suche für einen blauen Helden entschieden: 
-
--Bild von Held- 
+Die heutige Aufgabe bestand darin, eine passende Heldenspielfigur zu finden. Für uns war wichtig, dass der Held aus dem grauen Hintergrund heraussticht. Also haben wir uns nach langer Suche für einen blauen Helden entschieden.
 
 Im Gegensatz zu unserem Helden, gestaltete sich die Hintergrundsuche wesentlich schwieriger. Es gab kein keinen passenden Schlachthaushintergrund und wenn, passte dieser nicht in unsere Vorstellungen. Also haben wir zufällig den jetzigen Hintergrund gefunden, mit dem wir sowohl von der Farbgebung zufrieden sind, aber auch dem Ort an sich. 
-
--Bild von Hintergrund- 
 
 Nachdem wir diesen Hintergrund auf unsere Spieloberfläche angepasst haben, hatten wir endlich ein erstes Bild von unserem neuen Spiel. 
 
@@ -280,5 +275,6 @@ ausgeschaltet ist.
 <details>
 <summary>26.03.2019:</summary>
 
+In der heutigen Stunde haben wir es endlich geschafft, dass der Held beziehungsweise der Fuß wirklich auf der Plattform steht. Die gesamte Steuerung befindet sich nun in der Klasse „Fuss“. Mit diesem Erfolg kann der Held durch die Lücken fallen und schwebt auch nicht mehr, wenn er mit seinem Körper eine Fliese berührt. 
 
 </details>
