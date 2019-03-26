@@ -5,7 +5,7 @@ Arbeitsstunde| Datum
 -------- | -------- 
 Eins  | [27.11.2018](#1)  
 Zwei | [03.11.2018](#2)   
-Drei| Links 
+Drei| [11.12.2018](#3)
 Vier| Links 
 Fünf| 
 Sechs|
@@ -40,7 +40,7 @@ Es stand fest, dass wir eine Art Jump & run programmieren wollten.
 <details>
 <summary>03.11.2018:</summary>
 
-
+<a name="2"></a>Eins:
 
 Die vorangegangenen skizzierten Vorstellungen haben wir in dieser Zeit verfeinert. Tatsächlich war uns der Titel „Alles hat ein Ende nur die Wurst hat zwei“ uns davor schon klar. Wir wollte unseren Stil beibehalten und haben so auch das zweite Projekt nach einem deutschen Sprichwort benannt. Zu diesem Namen haben wir uns auch folgende Geschichte ausgedacht, die als Basis für das Spiel gelten soll: Die vielen gespielten Würstchen aus unserem ersten Spiel fallen aus dem Weltraum auf die Erde und sollen dort mithilfe eines heroischen Aktivisten wieder in Tiere verwandelt werden. Unser Spielziel stand also fest.
 </details>
@@ -48,7 +48,7 @@ Die vorangegangenen skizzierten Vorstellungen haben wir in dieser Zeit verfeiner
 <details>
 <summary>11.12.2018:</summary>
 
-
+<a name="3"></a>Eins:
 
 In dieser Stunde haben wir begonnen die Bestandteile des Spiels aufzulisten. Zusammenhängend damit ist auch die weitere Planung des Aussehens und des Aufbaus der Spieloberfläche wichtig geworden. Passend zu unserem Thema haben wir uns überlegt, das Spiel in Grautönen zu halten und in einem Schlachthaus stattfinden zu lassen. Auch die Plattformen , auf denen unser Held springt, sollten Fliesen sein, die solchen aus einem Schlachthaus ähneln. 
 Wir haben also passende Fliesen aus dem Internet gesucht: 
