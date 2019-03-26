@@ -48,10 +48,11 @@ Es stand fest, dass wir eine Art Jump & run programmieren wollten.
 Die vorangegangenen skizzierten Vorstellungen haben wir in dieser Zeit verfeinert. Tatsächlich war uns der Titel „Alles hat ein Ende nur die Wurst hat zwei“ uns davor schon klar. Wir wollte unseren Stil beibehalten und haben so auch das zweite Projekt nach einem deutschen Sprichwort benannt. Zu diesem Namen haben wir uns auch folgende Geschichte ausgedacht, die als Basis für das Spiel gelten soll: Die vielen gespielten Würstchen aus unserem ersten Spiel fallen aus dem Weltraum auf die Erde und sollen dort mithilfe eines heroischen Aktivisten wieder in Tiere verwandelt werden. Unser Spielziel stand also fest.
 </details>
 
+
+<a name="3"></a>Drei:
+
 <details>
 <summary>11.12.2018:</summary>
-
-<a name="3"></a>Eins:
 
 In dieser Stunde haben wir begonnen die Bestandteile des Spiels aufzulisten. Zusammenhängend damit ist auch die weitere Planung des Aussehens und des Aufbaus der Spieloberfläche wichtig geworden. Passend zu unserem Thema haben wir uns überlegt, das Spiel in Grautönen zu halten und in einem Schlachthaus stattfinden zu lassen. Auch die Plattformen , auf denen unser Held springt, sollten Fliesen sein, die solchen aus einem Schlachthaus ähneln. 
 Wir haben also passende Fliesen aus dem Internet gesucht: 
@@ -59,6 +60,8 @@ Wir haben also passende Fliesen aus dem Internet gesucht:
 -Bild von Fliesen- 
 
 </details>
+
+<a name="4"></a>Vier:
 
 <details>
 <summary>17.12.2018:</summary>
@@ -76,6 +79,8 @@ Nachdem wir diesen Hintergrund auf unsere Spieloberfläche angepasst haben, hatt
 
 </details>
 
+<a name="5"></a>Fünf:
+
 <details>
 <summary>18.12.2018:</summary>
 
@@ -84,6 +89,8 @@ Nachdem wir diesen Hintergrund auf unsere Spieloberfläche angepasst haben, hatt
 In dieser Stunde haben wir damit begonnen, die grundlegende Steuerung unseres Helden einzustellen, nachdem wir ihn in unser Spiel eingefügt haben. Außerdem stellten wir eine Größe ein, die zu unserer Spieloberfläche in diesem Zustand passte. Bewegen konnte sich der Held zum Ende dieser Stunde nur nach links und rechts auf der unteren Spielkante. Ein Problem eröffnete sich dabei: der Held guckt trotz der links-rechts- Bewegung nur in eine Richtung. Wir überlegten also wie wir dieses Problem umgehen können, sodass sich die Spielfigur in die jeweilige Richtung mitdreht. 
 
 </details>
+
+<a name="6"></a>Sechs:
 
 <details>
 <summary>08.01.2019:</summary>
@@ -95,6 +102,8 @@ Daraufhin haben wir die Fliesen mit paint zurechtgeschnitten, sodass nur ein Aus
 
 </details>
 
+<a name="7"></a>Sieben:
+
 <details>
 <summary>15.01.2019:</summary>
 
@@ -103,6 +112,8 @@ Daraufhin haben wir die Fliesen mit paint zurechtgeschnitten, sodass nur ein Aus
 Diese Arbeitsphase haben wir dafür genutzt, den groben Aufbau und Anreihung der Fliesen zu planen. Wir haben alle Fliesen in die Spieloberfläche gezogen, sodass die Steine zwar nicht festgesetzt haben, aber sehen konnten, wie die Struktur sein soll. Zuerst planten wir einen dreischichtigen Parcour, also mit drei Ebenen, aber da der Held trotz seine Größe immernoch springen können muss, war klar, dass es nur zwei Etagen geben kann, sodass der Ebenenabstand vergrößert ist. Also haben wir ein paar Stufen eingebaut und mehrere Löcher zwischen den Fliesen, wo der Held reinfallen kann. 
 
 </details>
+
+<a name="8"></a>Acht:
 
 <details>
 <summary>21.01.2019:</summary>
@@ -113,6 +124,8 @@ In dieser Stunde mussten wir die Fliesen erneut anordnen, da in der letzten Arbe
 
 </details>
 
+<a name="9"></a>Neun:
+
 <details>
 <summary>22.01.2019:</summary>
 
@@ -121,6 +134,8 @@ In dieser Stunde mussten wir die Fliesen erneut anordnen, da in der letzten Arbe
 Im Anschluss an den gestrigen Fortschritt, vervollständigten wir den Parcour mit den letzten Fliesen. Da wir jetzt unseren kompletten Aufbau nach unseren Wünschen errichtet haben, ging es nun darum, dass der Held auch springen kann. Die Programmierung haben wir uns wesentlich leichter vorgestellt, also haben wir angefangen aus mehreren Quellen Informationen zu gewinnen. Zunächst haben wir in dem Greenfootbuch nach einer passenden Erklärung gesucht. Tatsächlich gab es aber dort nur eine Seite, die auf ein gespeichertes Projekt im Greenfoot-Ordner verwies. Also  versuchten wir dieses dort zu finden, hatten aber keinen Erfolg. Aus diesem Grund googelten wir nach anderen Projekten, die auch das Konzept eines „Jump‘n Run“s verfolgten. Damit wurden wir zwar relativ schnell fündig, blickten aber nicht durch die Programmierung des Erstellers der Spiele. 
 
 </details>
+
+<a name="10"></a>Zehn:
 
 <details>
 <summary>25.01.2019:</summary>
@@ -131,6 +146,8 @@ Da wir im Informatikunterricht nicht mit den vorhandenen Materialien vorankamen,
 Heldens. 
 
 </details>
+
+<a name="11"></a>Elf:
 
 <details>
 <summary>29.01.2019:</summary>
@@ -144,6 +161,8 @@ Nach mehreren Versuchen sprang der Held zwar nach oben, aber blieb an der Stelle
 
 </details>
 
+<a name="12"></a>Zwölf:
+
 <details>
 <summary>02.02.2019:</summary>
 
@@ -153,6 +172,8 @@ Aus den Problemen der letzten Stunde, ergab sich, dass der Sprung optimiert werd
 Für letzteres dachten wir über eine Art timer nach, der den Held daran hindert, direkt nach seiner maximalen Flughöhe wieder zu fallen. 
 
 </details>
+
+<a name="13"></a>Dreizehn:
 
 <details>
 <summary>04.02.2019:</summary>
@@ -168,6 +189,8 @@ Also haben wir den Sprung mithilfe des Timers optimiert und auch die Flughöhe v
 
 </details>
 
+<a name="14"></a>Vierzehn:
+
 <details>
 <summary>12.02.2019:</summary>
 
@@ -179,6 +202,8 @@ Nach mehrmaligen Versuchen bewegte sich zwar das Bällchen an der oberen Stelle,
 
 </details>
 
+<a name="15"></a>Fünfzehn:
+
 <details>
 <summary>19.02.2019:</summary>
 
@@ -189,6 +214,8 @@ Nach erneutem Recherchieren zu Hause, waren wir in dieser Stunde in der Lage, da
 Unser nächster Schritt war die Programmierung, dass der Held auch wirklich auf den Plattformen stehen kann. Um zu wissen, wie das funktioniert, haben wir uns auch hier wieder ein Beispielspiel von der Greenfoot-Internetseite angeschaut. Aber auch diesmal war es ziemlich schwierig die richtigen Codes zu finden, die dafür zuständig waren, in einem Spiel, welches wir ja garnicht selbst entwickelt haben. Wir haben also viele Programmierungen von anderen Entwicklern angeschaut, aber keine hat uns bei unserem Problem geholfen. Was wir uns alleine zu diesem Zeitpunkt überlegt hatten, war, dass der Held springt und bei Berührung mit einer Plattform seine Gravitation ausgestellt wird. Mit diesem Wissen konnten wir uns zu Hause passende Codes überlegen. 
 
 </details>
+
+<a name="16"></a>Sechzehn:
 
 <details>
 <summary>25.02.2019:</summary>
@@ -203,6 +230,8 @@ Aber auch wenn der Held springen konnte und sogar genug Platz über seinem Kopf 
 
 </details>
 
+<a name="17"></a>Siebzehn:
+
 <details>
 <summary>26.02.2019:</summary>
 
@@ -212,6 +241,8 @@ Aber auch wenn der Held springen konnte und sogar genug Platz über seinem Kopf 
 Heute war uns wichtig, die Probleme aus letzter Stunde endlich zub beseitigen. Das Problem war, dass auch alle Überlegungen und Codes von zu Hause keine Besserung brachten und wir tatsächlich eine große Programmierpause einlegen mussten. Nachdem wir vieles ausgetestet haben, aber nichts funktioniert hat, wurde alles noch schlimmer, da selbst die einfachen Steuerungen genauso wie der Sprung nicht mehr funktionstüchtig waren. Der Grund war folgender: durch die vielen Codes, die wir getestet haben, wurden die Klassen so voll, dass viele gegeneinandergearbeitet haben oder einfach schlichtweg garnicht mehr funktionierten. Also mussten wir uns diese Stunde vor allem auf eine gute Strukturierung konzentrieren und wichtige und nicht wichtige Codes voneinander zu trennen und auch vieles zu löschen. Durch die ganzen Testprogrammierungen durchzublicken war ziemlich schwierig und auch zu sehen, welche von denen sinnvoll war und funktioniert hat und welche nicht. Wir haben uns also dazu entschieden, die gesamte Programmierung zu kommentieren, sodass sie nichts mehr bewirkt. Aus technischen Grpnden haben wir auch eine neue Heldenklasse entworfen, da selbst das benutzte Bild nicht mehr nach unseren Vorstellungen aussah. Dann haben wir nacheinander kleinste Codes wieder benutzungsfähig gemacht. Stück für Stück haben wir also alles gefiltert, bis wir wieder nur die nötigsten Programmierungen hatten. Mit dem Problem des Plattformlaufens sind wir aber immernoch nicht vorangeschritten. 
 
 </details>
+
+<a name="18"></a>Achtzehn:
 
 <details>
 <summary>04.03.2019:</summary>
@@ -228,6 +259,8 @@ Für diesen Punkt bräuchten wir ein ganz kleines Objekt und haben uns deshalb f
 
 </details>
 
+<a name="19"></a>Neunzehn:
+
 <details>
 <summary>05.03.2019:</summary>
 
@@ -239,6 +272,8 @@ Gegen Ende haben wir ihn entdeckt: wir haben versehentlich einen zweiten Helden 
 
 </details>
 
+<a name="20"></a>Zwanzig:
+
 <details>
 <summary>18.03.2019:</summary>
 
@@ -248,6 +283,8 @@ Gegen Ende haben wir ihn entdeckt: wir haben versehentlich einen zweiten Helden 
 Da wir mit der Problematik nicht vorangekommen sind, haben wir uns erstmal entschlossen, eines der ersten Probleme zu lösen, das wir noch hatten. Dies bestand darin, dass der Held immer in eine Richtung schaut und auch bei Richtungsänderung immer nach rechts gerichtet ist. Dieses Problem haben wir gelöst, indem wir für den Helden zwei Bilder eingestellt haben: Das nach rechts gedrehte Bild wird verwendet, wenn man die Pfeiltasten nach rechts drückt und das linke Bild wird sichtbar, wenn man die Pfeiltaste nach links drückt. Dafür mussten wir das zweite Bild wieder zuschneiden und spiegeln. 
 
 </details>
+
+<a name="21"></a>Einundzwanzig:
 
 <details>
 <summary>25.03.2019:</summary>
@@ -259,6 +296,8 @@ In dieser Stunde haben wir versucht, den Parcour zu optimieren. Das Problem war 
 ausgeschaltet ist. 
 
 </details>
+
+<a name="22"></a>Zweinundzwanzig:
 
 <details>
 <summary>26.03.2019:</summary>
