@@ -6,7 +6,7 @@ Arbeitsstunde| Datum
 Eins  | [27.11.2018](#1)  
 Zwei | [03.11.2018](#2)   
 Drei| [11.12.2018](#3)
-Vier| Links 
+Vier| [
 Fünf| 
 Sechs|
 Sieben|
@@ -60,7 +60,7 @@ Wir haben also passende Fliesen aus dem Internet gesucht:
 </details>
 
 <details>
-<summary>16.12.2018:</summary>
+<summary>17.12.2018:</summary>
 
 
 Die heutige Aufgabe bestand darin, eine passende Heldenspielfigur zu finden. Für uns war wichtig, dass der Held aus dem grauen Hintergrund heraussticht. Also haben wir uns nach langer Suche für einen blauen Helden entschieden: 
@@ -202,9 +202,19 @@ Aber auch wenn der Held springen konnte und sogar genug Platz über seinem Kopf 
 
 </details>
 
+<details>
+<summary>26.02.2019:</summary>
+
+
 **26.02.2019:**
 
 Heute war uns wichtig, die Probleme aus letzter Stunde endlich zub beseitigen. Das Problem war, dass auch alle Überlegungen und Codes von zu Hause keine Besserung brachten und wir tatsächlich eine große Programmierpause einlegen mussten. Nachdem wir vieles ausgetestet haben, aber nichts funktioniert hat, wurde alles noch schlimmer, da selbst die einfachen Steuerungen genauso wie der Sprung nicht mehr funktionstüchtig waren. Der Grund war folgender: durch die vielen Codes, die wir getestet haben, wurden die Klassen so voll, dass viele gegeneinandergearbeitet haben oder einfach schlichtweg garnicht mehr funktionierten. Also mussten wir uns diese Stunde vor allem auf eine gute Strukturierung konzentrieren und wichtige und nicht wichtige Codes voneinander zu trennen und auch vieles zu löschen. Durch die ganzen Testprogrammierungen durchzublicken war ziemlich schwierig und auch zu sehen, welche von denen sinnvoll war und funktioniert hat und welche nicht. Wir haben uns also dazu entschieden, die gesamte Programmierung zu kommentieren, sodass sie nichts mehr bewirkt. Aus technischen Grpnden haben wir auch eine neue Heldenklasse entworfen, da selbst das benutzte Bild nicht mehr nach unseren Vorstellungen aussah. Dann haben wir nacheinander kleinste Codes wieder benutzungsfähig gemacht. Stück für Stück haben wir also alles gefiltert, bis wir wieder nur die nötigsten Programmierungen hatten. Mit dem Problem des Plattformlaufens sind wir aber immernoch nicht vorangeschritten. 
+
+</details>
+
+<details>
+<summary>04.03.2019:</summary>
+
 
 **04.03.2019:**
 
@@ -215,13 +225,44 @@ Nachdem wir unsere Klassen also „aufgeräumt“ haben, versuchten wir uns heut
 Wir haben uns für die zweite Variante entschieden. Damit liegt nun auch der Kontakttest nurnoch bei dem Fuß und ist quasi unabhängig von dem Bild des Heldens. 
 Für diesen Punkt bräuchten wir ein ganz kleines Objekt und haben uns deshalb für eine Kartoffel entschieden, die wir auf einen Pixel verkleinert haben. Außerdem haben wir programmiert, dass die Kartoffel die gleichen Bewegungen macht, wie der Held selber. Auch die Programmierung für die Berührung mit einer Plattform haben wir in die Klasse der Kartoffel geschrieben. Der Zusammenschluss von dem Held un der Kartoffel hat somit funktioniert, aber die Grundbewegungen (rechts, links, Sprung) haben nicht mehr geklappt. Wenn man den Helden an einer Position ohne Boden gestellt hat, fiel er zwar herunter durch die Gravitation, konnte aber nicht mehr springen. 
 
+</details>
+
+<details>
+<summary>05.03.2019:</summary>
+
+
 **05.03.2019:**
 
 Mit unseren gestrigen Problemen starteten wir die heutige Stunde mit der Rekonstruktion der Bewegungen des Helden. Trotz der Umstellungen des Codes für die Bewegungen auf die Kartoffel, funktionierte nichts. Also standen wir vor einem großen Problem: der Held konnte zu diesem Zeitpunkt nichts machen, also konnten wir weder die vorangegangenen Einstellungen probieren, noch konnten wir weiter arbeiten. Ein weiteres Problem war, dass die Kartoffel nicht mehr an dem Helden hing. Also bestand der Hauptteil dieser Stunde darin, den Fehler zu finden.  
-Gegen Ende haben wir ihn entdeckt: wir haben versehentlich einen zweiten Helden in die Welt gesetzt, der aber nicht zu sehen war, weil er außerhalb der Spielwelten war. Folglich war die Kaartoffel nicht mehr an dewm sichtbaren Helden, sonder an dem anderen und damit waren die Bewegungsabläufe auch nicht mehr funktionstüchtig. Nach dem Löschen 
+Gegen Ende haben wir ihn entdeckt: wir haben versehentlich einen zweiten Helden in die Welt gesetzt, der aber nicht zu sehen war, weil er außerhalb der Spielwelten war. Folglich war die Kaartoffel nicht mehr an dewm sichtbaren Helden, sonder an dem anderen und damit waren die Bewegungsabläufe auch nicht mehr funktionstüchtig. Nach dem Löschen dieses Helden hat wenigstens die Steuerung mit dem Spung geklappt, aber immernoch nicht fehlerfrei, denn es ist immernoch der Held, der die Gravitation bei Berührung beeinflusst und nicht die Kartoffel. Wenn also der Held die Plattformen berührt, kann er nicht fallen. 
+
+</details>
+
+<details>
+<summary>18.03.2019:</summary>
+
 
 **18.03.2019:**
 
+Da wir mit der Problematik nicht vorangekommen sind, haben wir uns erstmal entschlossen, eines der ersten Probleme zu lösen, das wir noch hatten. Dies bestand darin, dass der Held immer in eine Richtung schaut und auch bei Richtungsänderung immer nach rechts gerichtet ist. Dieses Problem haben wir gelöst, indem wir für den Helden zwei Bilder eingestellt haben: Das nach rechts gedrehte Bild wird verwendet, wenn man die Pfeiltasten nach rechts drückt und das linke Bild wird sichtbar, wenn man die Pfeiltaste nach links drückt. Dafür mussten wir das zweite Bild wieder zuschneiden und spiegeln. 
+
+</details>
+
+<details>
+<summary>25.03.2019:</summary>
+
+
 **25.03.2019:**
 
+In dieser Stunde haben wir versucht, den Parcour zu optimieren. Das Problem war nämlich, dass der Held nicht durch die Lücke zwischen den Steinen gefallen ist. Wir vermuteten, dass dies daran liegt, dass der Held einen zu großen unsichtbaren Bildrand hat und er somit zu breit für die Lücke war. Also haben wir ihn kleiner ausgeschnitten und erneut versucht, aber auch in diesem Fall gab es keine Verbesserung. Folglich könnte auch dieses Problem eventuell nur gelöst werden, wenn tatsächlich nur die Kartoffel darüber entscheidet, ob der Held nach unten fallen soll oder nicht. Solange der Held die Berührung mit einer Plattform prüft, ist er zu breit und berührt in der doch relativen Lücke die ganze Zeit eine Fliese, weshalb die Gravitation die ganze Zeit 
+ausgeschaltet ist. 
+
+</details>
+
+<details>
+<summary>26.03.2019:</summary>
+
+
 **26.03.2019:**
+
+</details>
