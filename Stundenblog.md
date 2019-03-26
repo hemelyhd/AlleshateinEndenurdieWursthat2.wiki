@@ -45,7 +45,7 @@ Es stand fest, dass wir eine Art Jump & run programmieren wollten.
 
 
 
-Die vorangegangenen skizzierten Vorstellungen haben wir in dieser Zeit verfeinert. Tatsächlich war uns der Titel „Alles hat ein Ende nur die Wurst hat zwei“ uns davor schon klar. Wir wollte unseren Stil beibehalten und haben so auch das zweite Projekt nach einem deutschen Sprichwort benannt. Zu diesem Namen haben wir uns auch folgende Geschichte ausgedacht, die als Basis für das Spiel gelten soll: Die vielen gespielten Würstchen aus unserem ersten Spiel fallen aus dem Weltraum auf die Erde und sollen dort mithilfe eines heroischen Aktivisten wieder in Tiere verwandelt werden. Unser Spielziel stand also fest.
+Die vorangegangenen skizzierten Vorstellungen haben wir in dieser Zeit verfeinert. Tatsächlich war uns der Titel „Alles hat ein Ende nur die Wurst hat zwei“ uns davor schon klar. Wir wollte unseren Stil beibehalten und haben so auch das zweite Projekt nach einem deutschen Sprichwort benannt. Zu diesem Namen haben wir uns auch folgende Geschichte ausgedacht, die als Basis für das Spiel gelten soll: Die vielen gespielten Würstchen aus unserem ersten Spiel fallen aus dem Weltraum auf die Erde und sollen dort mithilfe eines heroischen Aktivisten wieder in Tiere verwandelt werden. Unser Spielziel stand also auch fest.
 </details>
 
 
@@ -54,8 +54,8 @@ Die vorangegangenen skizzierten Vorstellungen haben wir in dieser Zeit verfeiner
 <details>
 <summary>11.12.2018:</summary>
 
-In dieser Stunde haben wir begonnen die Bestandteile des Spiels aufzulisten. Zusammenhängend damit ist auch die weitere Planung des Aussehens und des Aufbaus der Spieloberfläche wichtig geworden. Passend zu unserem Thema haben wir uns überlegt, das Spiel in Grautönen zu halten und in einem Schlachthaus stattfinden zu lassen. Auch die Plattformen , auf denen unser Held springt, sollten Fliesen sein, die solchen aus einem Schlachthaus ähneln. 
-Wir haben also passende Fliesen aus dem Internet gesucht: 
+In dieser Stunde haben wir begonnen, die Bestandteile des Spiels aufzulisten. Zusammenhängend damit ist auch die weitere Planung des Aussehens und des Aufbaus der Spieloberfläche wichtig geworden. Passend zu unserem Thema haben wir uns überlegt, das Spiel in Grautönen zu halten und in einem Schlachthaus stattfinden zu lassen. Auch die Plattformen , auf denen unser Held springt, sollten Fliesen sein, die solchen aus einem Schlachthaus ähneln. 
+Wir haben also passende Fliesen aus dem Internet gesucht. 
 
 
 </details>
@@ -66,9 +66,9 @@ Wir haben also passende Fliesen aus dem Internet gesucht:
 <summary>17.12.2018:</summary>
 
 
-Die heutige Aufgabe bestand darin, eine passende Heldenspielfigur zu finden. Für uns war wichtig, dass der Held aus dem grauen Hintergrund heraussticht. Also haben wir uns nach langer Suche für einen blauen Helden entschieden.
+Die heutige Aufgabe bestand darin, eine passende Heldenspielfigur zu finden. Für uns war wichtig, dass der Held aus dem grauen Hintergrund heraussticht. Also haben wir uns nach einiger Suche für einen blauen Helden entschieden.
 
-Im Gegensatz zu unserem Helden, gestaltete sich die Hintergrundsuche wesentlich schwieriger. Es gab kein keinen passenden Schlachthaushintergrund und wenn, passte dieser nicht in unsere Vorstellungen. Also haben wir zufällig den jetzigen Hintergrund gefunden, mit dem wir sowohl von der Farbgebung zufrieden sind, aber auch dem Ort an sich. 
+Im Gegensatz zu unserem Helden, gestaltete sich die Hintergrundsuche wesentlich schwieriger. Es gab kein keinen passenden Schlachthaushintergrund und wenn, passte dieser nicht in unsere Vorstellungen. Also haben wir zufällig den jetzigen Hintergrund gefunden, mit dem wir sowohl von der Farbgebung zufrieden sind, aber auch dem Ort an sich. Außerdem passte er in die Maße der Spieloberfläche. 
 
 Nachdem wir diesen Hintergrund auf unsere Spieloberfläche angepasst haben, hatten wir endlich ein erstes Bild von unserem neuen Spiel. 
 
@@ -79,9 +79,7 @@ Nachdem wir diesen Hintergrund auf unsere Spieloberfläche angepasst haben, hatt
 <details>
 <summary>18.12.2018:</summary>
 
-
-
-In dieser Stunde haben wir damit begonnen, die grundlegende Steuerung unseres Helden einzustellen, nachdem wir ihn in unser Spiel eingefügt haben. Außerdem stellten wir eine Größe ein, die zu unserer Spieloberfläche in diesem Zustand passte. Bewegen konnte sich der Held zum Ende dieser Stunde nur nach links und rechts auf der unteren Spielkante. Ein Problem eröffnete sich dabei: der Held guckt trotz der links-rechts- Bewegung nur in eine Richtung. Wir überlegten also wie wir dieses Problem umgehen können, sodass sich die Spielfigur in die jeweilige Richtung mitdreht. 
+In dieser Stunde haben wir damit begonnen, die grundlegende Steuerung unseres Helden einzustellen, nachdem wir ihn in unser Spiel eingefügt haben. Außerdem stellten wir eine Größe ein, die zu unserer Spieloberfläche in diesem Zustand passte. Bewegen konnte sich der Held zum Ende dieser Stunde nur nach links und rechts auf der unteren Spielkante. Ein Problem eröffnete sich dabei: der Held guckt trotz der links-rechts- Bewegung nur in eine Richtung. Wir überlegten also, wie wir dieses Problem umgehen können, sodass sich die Spielfigur in die jeweilige Richtung mitdreht. 
 
 </details>
 
@@ -92,7 +90,7 @@ In dieser Stunde haben wir damit begonnen, die grundlegende Steuerung unseres He
 
 
 Das Ziel der heutigen Stunde bestand in der weiteren Planung des Spielablaufs. Wir haben uns für eine Art Parcour entschlossen, auf dem der Held mit Sprüngen auf die Fliesen die obere rechte Ecke erreichen muss. Dort soll dann ein Teller sein mit einer Wurst. Wir haben also den Teller aus dem alten Spiel genommen und ihn in die Ecke festgesetzt, genauso wie die Wurst. Natürlich haben wir dafür auch wieder eine Größe eingestellt, die passend war. 
-Daraufhin haben wir die Fliesen mit paint zurechtgeschnitten, sodass nur ein Ausschnitt des Bildes aus dem Imternet zu sehen war.
+Daraufhin haben wir die Fliesen mit paint zurechtgeschnitten, sodass nur ein Ausschnitt des Bildes aus dem Internet zu sehen war.
 
 </details>
 
@@ -102,7 +100,7 @@ Daraufhin haben wir die Fliesen mit paint zurechtgeschnitten, sodass nur ein Aus
 <summary>15.01.2019:</summary>
 
 
-Diese Arbeitsphase haben wir dafür genutzt, den groben Aufbau und Anreihung der Fliesen zu planen. Wir haben alle Fliesen in die Spieloberfläche gezogen, sodass die Steine zwar nicht festgesetzt haben, aber sehen konnten, wie die Struktur sein soll. Zuerst planten wir einen dreischichtigen Parcour, also mit drei Ebenen, aber da der Held trotz seine Größe immernoch springen können muss, war klar, dass es nur zwei Etagen geben kann, sodass der Ebenenabstand vergrößert ist. Also haben wir ein paar Stufen eingebaut und mehrere Löcher zwischen den Fliesen, wo der Held reinfallen kann. 
+Diese Arbeitsphase haben wir dafür genutzt, den groben Aufbau und Anreihung der Fliesen zu planen. Wir haben alle Fliesen in die Spieloberfläche gezogen, sodass die Steine zwar nicht festgesetzt waren, wir aber sehen konnten, wie die Struktur sein soll. Zuerst planten wir einen dreischichtigen Parcour, also mit drei Ebenen, aber da der Held trotz seiner Größe immernoch springen können muss, war klar, dass es nur zwei Etagen geben kann, sodass der Ebenenabstand vergrößert ist. Also haben wir ein paar Stufen eingebaut und mehrere Löcher zwischen den Fliesen, wo der Held reinfallen kann. 
 
 </details>
 
@@ -122,7 +120,7 @@ In dieser Stunde mussten wir die Fliesen erneut anordnen, da in der letzten Arbe
 <summary>22.01.2019:</summary>
 
 
-Im Anschluss an den gestrigen Fortschritt, vervollständigten wir den Parcour mit den letzten Fliesen. Da wir jetzt unseren kompletten Aufbau nach unseren Wünschen errichtet haben, ging es nun darum, dass der Held auch springen kann. Die Programmierung haben wir uns wesentlich leichter vorgestellt, also haben wir angefangen aus mehreren Quellen Informationen zu gewinnen. Zunächst haben wir in dem Greenfootbuch nach einer passenden Erklärung gesucht. Tatsächlich gab es aber dort nur eine Seite, die auf ein gespeichertes Projekt im Greenfoot-Ordner verwies. Also  versuchten wir dieses dort zu finden, hatten aber keinen Erfolg. Aus diesem Grund googelten wir nach anderen Projekten, die auch das Konzept eines „Jump‘n Run“s verfolgten. Damit wurden wir zwar relativ schnell fündig, blickten aber nicht durch die Programmierung des Erstellers der Spiele. 
+Im Anschluss an den gestrigen Fortschritt, vervollständigten wir den Parcour mit den letzten Fliesen. Da wir jetzt unseren kompletten Aufbau nach unseren Wünschen errichtet haben, ging es nun darum, dass der Held auch springen kann. Die Programmierung haben wir uns wesentlich leichter vorgestellt, also haben wir angefangen aus mehreren Quellen Informationen zu gewinnen. Zunächst haben wir in dem Greenfootbuch nach einer passenden Erklärung gesucht. Tatsächlich gab es aber dort nur eine Seite, die auf ein gespeichertes Projekt in einem Greenfoot-Ordner verwies. Also  versuchten wir dieses dort zu finden, hatten aber keinen Erfolg. Aus diesem Grund googelten wir nach anderen Projekten, die auch das Konzept eines „Jump‘n Run“s verfolgten. Damit wurden wir zwar relativ schnell fündig, blickten aber nicht durch die Programmierung des Erstellers der Spiele. 
 
 </details>
 
@@ -133,7 +131,7 @@ Im Anschluss an den gestrigen Fortschritt, vervollständigten wir den Parcour mi
 
 25.01.2019:
 
-Da wir im Informatikunterricht nicht mit den vorhandenen Materialien vorankamen, haben wir die Arbeit auf zu Hause verlegt. Dort offenbarte sich für uns aber das größte Problem: wir waren weder in der Lage mit unseren PCs und Laptops das Projekt zu öffnen, noch daran zu arbeiten. Für uns gestaltete sich das, als eins der größten Probleme, da wir nicht zu Hause weiterarbeiten konnten. Wir waren also darauf angewiesen alle recherchierten Sachen und Informationen beziehungsweise mögliche Lösungsvorschläge umständlich aufzuschreiben, um die dann in den Informatikstunden zu testen. Damit ging nicht nur enorm viel Zeit verloren, die wir zu Hause nur zu Recherchezwecken nutzen konnten, sondern auch direkte Testversuche waren so nicht möglich. Dennoch versuchten wir das beste daraus zu machen und arbeiteten so viele Möglichkeiten zu Hause aus, dass wir diese in der Schule direkt nacheinander testen konnten. In diesem Fall suchten wir also nach Möglichkeiten für einen Sprung des 
+Da wir im Informatikunterricht nicht mit den vorhandenen Materialien vorankamen, haben wir die Arbeit auf zu Hause verlegt. Dort offenbarte sich für uns aber das größte Problem: wir waren weder in der Lage mit unseren PCs und Laptops das Projekt zu öffnen, noch daran zu arbeiten. Für uns gestaltete sich das als eins der größten Probleme, da wir nicht zu Hause weiterarbeiten konnten. Wir waren also darauf angewiesen, alle recherchierten Sachen und Informationen beziehungsweise mögliche Lösungsvorschläge umständlich aufzuschreiben, um die dann in den Informatikstunden zu testen. Damit ging nicht nur enorm viel Zeit verloren, die wir zu Hause nur zu Recherchezwecken nutzen konnten, sondern auch direkte Testversuche waren so nicht möglich. Dennoch versuchten wir das beste daraus zu machen und arbeiteten so viele Möglichkeiten zu Hause aus, dass wir diese in der Schule direkt nacheinander testen konnten. In diesem Fall suchten wir also nach Möglichkeiten für einen Sprung des 
 Heldens. 
 
 </details>
@@ -158,7 +156,7 @@ Nach mehreren Versuchen sprang der Held zwar nach oben, aber blieb an der Stelle
 
 02.02.2019: 
 
-Aus den Problemen der letzten Stunde, ergab sich, dass der Sprung optimiert werden muss. Es gab die Möglichkeit, dass der Held an sich einfach langsamer springt, dass er langsamer fällt oder für einem kurzen, nicht aktiv bemerkbaren Moment, in der Luft stehen bleibt. 
+Aus den Problemen der letzten Stunde, ergab sich, dass der Sprung optimiert werden muss. Es gab die Möglichkeit, dass der Held an sich einfach langsamer springt, dass er langsamer fällt oder für einen kurzen, nicht aktiv bemerkbaren Moment, in der Luft stehen bleibt. 
 Für letzteres dachten wir über eine Art timer nach, der den Held daran hindert, direkt nach seiner maximalen Flughöhe wieder zu fallen. 
 
 </details>
@@ -182,8 +180,6 @@ Also haben wir den Sprung mithilfe des Timers optimiert und auch die Flughöhe v
 
 <details>
 <summary>12.02.2019:</summary>
-
-
 
 Da wir noch nicht zufrieden mit unserem Parcour waren und uns noch etwas dynamisches gefehlt hat, was sich konstant bewegt, haben wir uns in dieser Stunde genau darüber Gedanken gemacht. Wir entschieden uns für ein Hackbällchen, dass als bewegliche Plattform auch zum Raufspringen für den Helden geeignet ist. Auch hier war unser Ziel wieder leichter gesagt als getan. Unsere Probleme lagen zum einen darin, dass sich der Ball konstant nach oben und unten bewegen soll und an einer bestimmten Stelle (nicht am Spielrand) wieder umdrehen soll ohne dabei seine Blickrichtung zu ändern, sodass die flache Fläche immer nach oben gerichtet ist. Zum anderen soll sich das Hackbällche ohne aktive Betätigung bewegen und nicht stehen bleiben. 
 In unserem Fall fing es entweder garnicht an sich zu bewegen oder flog über dan Spielrand nach oben oder nach unten heraus. 
@@ -222,7 +218,7 @@ Aber auch wenn der Held springen konnte und sogar genug Platz über seinem Kopf 
 <details>
 <summary>26.02.2019:</summary>
 
-Heute war uns wichtig, die Probleme aus letzter Stunde endlich zub beseitigen. Das Problem war, dass auch alle Überlegungen und Codes von zu Hause keine Besserung brachten und wir tatsächlich eine große Programmierpause einlegen mussten. Nachdem wir vieles ausgetestet haben, aber nichts funktioniert hat, wurde alles noch schlimmer, da selbst die einfachen Steuerungen genauso wie der Sprung nicht mehr funktionstüchtig waren. Der Grund war folgender: durch die vielen Codes, die wir getestet haben, wurden die Klassen so voll, dass viele gegeneinandergearbeitet haben oder einfach schlichtweg garnicht mehr funktionierten. Also mussten wir uns diese Stunde vor allem auf eine gute Strukturierung konzentrieren und wichtige und nicht wichtige Codes voneinander zu trennen und auch vieles zu löschen. Durch die ganzen Testprogrammierungen durchzublicken war ziemlich schwierig und auch zu sehen, welche von denen sinnvoll war und funktioniert hat und welche nicht. Wir haben uns also dazu entschieden, die gesamte Programmierung zu kommentieren, sodass sie nichts mehr bewirkt. Aus technischen Grpnden haben wir auch eine neue Heldenklasse entworfen, da selbst das benutzte Bild nicht mehr nach unseren Vorstellungen aussah. Dann haben wir nacheinander kleinste Codes wieder benutzungsfähig gemacht. Stück für Stück haben wir also alles gefiltert, bis wir wieder nur die nötigsten Programmierungen hatten. Mit dem Problem des Plattformlaufens sind wir aber immernoch nicht vorangeschritten. 
+Heute war uns wichtig, die Probleme aus letzter Stunde endlich zub beseitigen. Das Problem war, dass auch alle Überlegungen und Codes von zu Hause keine Besserung brachten und wir tatsächlich eine große Programmierpause einlegen mussten. Nachdem wir vieles ausgetestet haben, aber nichts funktioniert hat, wurde alles noch schlimmer, da selbst die einfachen Steuerungen genauso wie der Sprung nicht mehr funktionstüchtig waren. Der Grund war folgender: durch die vielen Codes, die wir getestet haben, wurden die Klassen so voll, dass viele gegeneinandergearbeitet haben oder schlichtweg garnicht mehr funktionierten. Also mussten wir uns diese Stunde vor allem auf eine gute Strukturierung konzentrieren und wichtige und nicht wichtige Codes voneinander trennen und auch vieles löschen. Durch die ganzen Testprogrammierungen durchzublicken war ziemlich schwierig und auch zu sehen, welche von denen sinnvoll war und funktioniert hat und welche nicht. Wir haben uns also dazu entschieden, die gesamte Programmierung zu kommentieren, sodass sie nichts mehr bewirkt. Aus technischen Gründen haben wir auch eine neue Heldenklasse entworfen, da selbst das benutzte Bild nicht mehr nach unseren Vorstellungen aussah. Dann haben wir nacheinander kleinste Codes wieder benutzungsfähig gemacht. Stück für Stück haben wir also alles gefiltert, bis wir wieder nur die nötigsten Programmierungen hatten. Mit dem Problem des Plattformlaufens sind wir aber immernoch nicht vorangeschritten. 
 
 </details>
 
@@ -278,3 +274,4 @@ ausgeschaltet ist.
 In der heutigen Stunde haben wir es endlich geschafft, dass der Held beziehungsweise der Fuß wirklich auf der Plattform steht. Die gesamte Steuerung befindet sich nun in der Klasse „Fuss“. Mit diesem Erfolg kann der Held durch die Lücken fallen und schwebt auch nicht mehr, wenn er mit seinem Körper eine Fliese berührt. 
 
 </details>
+ 
