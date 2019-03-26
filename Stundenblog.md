@@ -183,7 +183,7 @@ Nach mehrmaligen Versuchen bewegte sich zwar das Bällchen an der oberen Stelle,
 
 Nach erneutem Recherchieren zu Hause, waren wir in dieser Stunde in der Lage, das Hackbällchen zu dem mehrfachen Durchlaufen der Programmierung zu bringen. Also hat sich das Hackbällchen endlich kontinuierlich von oben nach unten bewegt. In dieser Stunde war für uns auch wichtig, an welchen Stellen sich das Hack bewegt. Dabei mussten wir beachten, dass der Held genug Platz hat, sich zu bewegen, aber es auch von der Sprunghöhe schafft, auf die Plattform zu springen. Zusätzlich dazu müssten wir darauf achten, dass das Bällchen nur so hoch fliegt, dass der Kopf des Heldens, wenn er während der Bewegung darauf stehen bleibt, nicht die obere Spielkante berührt. Nach den vielen Einstellungen zu dieser Bewegung, war die Programmierung für das Hackbällchen letztendlich geschafft. 
 
-Unser nächster Schritt war die Programmierung, dass der Held auch wirklich auf den Plattformen stehen kann. 
+Unser nächster Schritt war die Programmierung, dass der Held auch wirklich auf den Plattformen stehen kann. Um zu wissen, wie das funktioniert, haben wir uns auch hier wieder ein Beispielspiel von der Greenfoot-Internetseite angeschaut. Aber auch diesmal war es ziemlich schwierig die richtigen Codes zu finden, die dafür zuständig waren, in einem Spiel, welches wir ja garnicht selbst entwickelt haben. Wir haben also viele Programmierungen von anderen Entwicklern angeschaut, aber keine hat uns bei unserem Problem geholfen. Was wir uns alleine zu diesem Zeitpunkt überlegt hatten, war, dass der Held springt und bei Berührung mit einer Plattform seine Gravitation ausgestellt wird. Mit diesem Wissen konnten wir uns zu Hause passende Codes überlegen. 
 
 </details>
 
@@ -191,6 +191,12 @@ Unser nächster Schritt war die Programmierung, dass der Held auch wirklich auf 
 <summary>25.02.2019:</summary>
 
 **25.02.2019:**
+
+Die aufgeschriebenen Überlegungen von zu Hause konnten heute getestet werden. Wir haben es mit mehreren Varianten unserer Grunidee versucht (Gravitation aus, wenn Held Plattform berührt), doch keine dieser Möglichkeiten funktionierte nach unseren Vorstellungen. 
+Entweder schaffte es der Held garnicht mehr zu springen, denn schließlich stand er von Anfang auf einer Plattform und durch einen Programmierfehler wurde der gesamte Sprungvorgang ausgestellt, also auch das Hochspringen an sich. 
+Als wir dieses Problem gelöst haben, kamen weitere dazu. Wenn der Held hoch springt, trifft er in der ersten Ebene mit seinem Kopf auch gegen eine Plattform und so wie wir es auch programmiert hatten, schaltete sich die Gravitation aus. Der Held hing also mit seinem Kopf von unten gegen einer Plattform. 
+Aber auch wenn der Held springen konnte und sogar genug Platz über seinem Kopf aufzuweisen hatte, war dieser Sprungvorgang aus einem jetzt noch nicht klaren Ursache nur einmal möglich, was uns zum ersten Problem führte. Mit einer riesen Problemliste verlegten wir die Arbeit also auf zu Hause. 
+
 
 </details>
 **26.02.2019:**
