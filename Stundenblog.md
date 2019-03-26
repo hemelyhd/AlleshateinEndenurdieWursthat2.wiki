@@ -212,10 +212,13 @@ Nachdem wir unsere Klassen also „aufgeräumt“ haben, versuchten wir uns heut
 1. Wir müssen in dem Helden einen Punkt festsetzen, der den Kontakt prüft, und eben diesen in den Fuß setzen. 
 2. wir nehmen uns einen externen Punkt, den wir unter den Fuß setzen und quasi allen Bewegungen des Heldens folgt. 
 
-Wir haben uns für die zweite Variante entschieden. Damit liegt nun auch der Kontakttest nurnoch bei dem Fuß und ist quasi unabhängig mit dem Bild des Heldens. 
-Für diesen Punkt bräuchten wir ein ganz kleines Objekt und haben uns deshalb 
+Wir haben uns für die zweite Variante entschieden. Damit liegt nun auch der Kontakttest nurnoch bei dem Fuß und ist quasi unabhängig von dem Bild des Heldens. 
+Für diesen Punkt bräuchten wir ein ganz kleines Objekt und haben uns deshalb für eine Kartoffel entschieden, die wir auf einen Pixel verkleinert haben. Außerdem haben wir programmiert, dass die Kartoffel die gleichen Bewegungen macht, wie der Held selber. Auch die Programmierung für die Berührung mit einer Plattform haben wir in die Klasse der Kartoffel geschrieben. Der Zusammenschluss von dem Held un der Kartoffel hat somit funktioniert, aber die Grundbewegungen (rechts, links, Sprung) haben nicht mehr geklappt. Wenn man den Helden an einer Position ohne Boden gestellt hat, fiel er zwar herunter durch die Gravitation, konnte aber nicht mehr springen. 
 
 **05.03.2019:**
+
+Mit unseren gestrigen Problemen starteten wir die heutige Stunde mit der Rekonstruktion der Bewegungen des Helden. Trotz der Umstellungen des Codes für die Bewegungen auf die Kartoffel, funktionierte nichts. Also standen wir vor einem großen Problem: der Held konnte zu diesem Zeitpunkt nichts machen, also konnten wir weder die vorangegangenen Einstellungen probieren, noch konnten wir weiter arbeiten. Ein weiteres Problem war, dass die Kartoffel nicht mehr an dem Helden hing. Also bestand der Hauptteil dieser Stunde darin, den Fehler zu finden.  
+Gegen Ende haben wir ihn entdeckt: wir haben versehentlich einen zweiten Helden in die Welt gesetzt, der aber nicht zu sehen war, weil er außerhalb der Spielwelten war. Folglich war die Kaartoffel nicht mehr an dewm sichtbaren Helden, sonder an dem anderen und damit waren die Bewegungsabläufe auch nicht mehr funktionstüchtig. Nach dem Löschen 
 
 **18.03.2019:**
 
