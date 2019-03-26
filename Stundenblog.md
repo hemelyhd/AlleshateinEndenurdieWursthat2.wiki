@@ -261,7 +261,7 @@ Da wir mit der Problematik nicht vorangekommen sind, haben wir uns erstmal entsc
 <details>
 <summary>25.03.2019:</summary>
 
-In dieser Stunde haben wir versucht, den Parcour zu optimieren. Das Problem war nämlich, dass der Held nicht durch die Lücke zwischen den Steinen gefallen ist. Wir vermuteten, dass dies daran liegt, dass der Held einen zu großen unsichtbaren Bildrand hat und er somit zu breit für die Lücke war. Also haben wir ihn kleiner ausgeschnitten und erneut versucht, aber auch in diesem Fall gab es keine Verbesserung. Folglich könnte auch dieses Problem eventuell nur gelöst werden, wenn tatsächlich nur die Kartoffel darüber entscheidet, ob der Held nach unten fallen soll oder nicht. Solange der Held die Berührung mit einer Plattform prüft, ist er zu breit und berührt in der doch relativen Lücke die ganze Zeit eine Fliese, weshalb die Gravitation die ganze Zeit 
+In dieser Stunde haben wir versucht, den Parcour zu optimieren. Das Problem war nämlich, dass der Held nicht durch die Lücke zwischen den Steinen gefallen ist. Wir vermuteten, dass dies daran liegt, dass der Held einen zu großen unsichtbaren Bildrand hat und er somit zu breit für die Lücke war. Also haben wir ihn kleiner ausgeschnitten und es erneut versucht, aber auch in diesem Fall gab es keine Verbesserung. Folglich könnte auch dieses Problem eventuell nur gelöst werden, wenn tatsächlich nur die Kartoffel darüber entscheidet, ob der Held nach unten fallen soll oder nicht. Solange der Held die Berührung mit einer Plattform prüft, ist er zu breit und berührt in der doch relativen Lücke die ganze Zeit eine Fliese, weshalb die Gravitation die ganze Zeit 
 ausgeschaltet ist. 
 
 </details>
@@ -271,7 +271,7 @@ ausgeschaltet ist.
 <details>
 <summary>26.03.2019:</summary>
 
-In der heutigen Stunde haben wir es endlich geschafft, dass der Held beziehungsweise der Fuß wirklich auf der Plattform steht. Die gesamte Steuerung befindet sich nun in der Klasse „Fuss“. Mit diesem Erfolg kann der Held durch die Lücken fallen und schwebt auch nicht mehr, wenn er mit seinem Körper eine Fliese berührt. 
+In der heutigen Stunde haben wir es endlich geschafft, dass der Held, beziehungsweise der Fuß, wirklich auf der Plattform steht. Die gesamte Steuerung befindet sich nun in der Klasse „Fuss“. Mit diesem Erfolg kann der Held durch die Lücken fallen und schwebt auch nicht mehr, wenn er mit seinem Körper eine Fliese berührt. 
 
 </details>
  
