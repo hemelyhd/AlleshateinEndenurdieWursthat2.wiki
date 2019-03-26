@@ -95,7 +95,6 @@ In dieser Stunde haben wir damit begonnen, die grundlegende Steuerung unseres He
 <details>
 <summary>08.01.2019:</summary>
 
-**08.01.2019:**
 
 Das Ziel der heutigen Stunde bestand in der weiteren Planung des Spielablaufs. Wir haben uns für eine Art Parcour entschlossen, auf dem der Held mit Sprüngen auf die Fliesen die obere rechte Ecke erreichen muss. Dort soll dann ein Teller sein mit einer Wurst. Wir haben also den Teller aus dem alten Spiel genommen und ihn in die Ecke festgesetzt, genauso wie die Wurst. Natürlich haben wir dafür auch wieder eine Größe eingestellt, die passend war. 
 Daraufhin haben wir die Fliesen mit paint zurechtgeschnitten, sodass nur ein Ausschnitt des Bildes aus dem Imternet zu sehen war.
@@ -107,7 +106,6 @@ Daraufhin haben wir die Fliesen mit paint zurechtgeschnitten, sodass nur ein Aus
 <details>
 <summary>15.01.2019:</summary>
 
-**15.01.2019:**
 
 Diese Arbeitsphase haben wir dafür genutzt, den groben Aufbau und Anreihung der Fliesen zu planen. Wir haben alle Fliesen in die Spieloberfläche gezogen, sodass die Steine zwar nicht festgesetzt haben, aber sehen konnten, wie die Struktur sein soll. Zuerst planten wir einen dreischichtigen Parcour, also mit drei Ebenen, aber da der Held trotz seine Größe immernoch springen können muss, war klar, dass es nur zwei Etagen geben kann, sodass der Ebenenabstand vergrößert ist. Also haben wir ein paar Stufen eingebaut und mehrere Löcher zwischen den Fliesen, wo der Held reinfallen kann. 
 
@@ -118,7 +116,6 @@ Diese Arbeitsphase haben wir dafür genutzt, den groben Aufbau und Anreihung der
 <details>
 <summary>21.01.2019:</summary>
 
-**21.01.2019:**
 
 In dieser Stunde mussten wir die Fliesen erneut anordnen, da in der letzten Arbeitsphase die Steine nur an die richtige Position gezogen worden sind, aber noch nicht in der Welt festgesetzt waren. Also strukturierten wir die Plattformen und speicherten jeden Standort. Dafür untersuchten wir jede einzelne Fliese nach den Koordinaten und schrieben eben diese in den Constructor der Welt.  Da diese Arbeit ziemlich aufwändig war, schafften wir es nicht, sie zu beenden. 
 
@@ -129,7 +126,6 @@ In dieser Stunde mussten wir die Fliesen erneut anordnen, da in der letzten Arbe
 <details>
 <summary>22.01.2019:</summary>
 
-**22.01.2019:**
 
 Im Anschluss an den gestrigen Fortschritt, vervollständigten wir den Parcour mit den letzten Fliesen. Da wir jetzt unseren kompletten Aufbau nach unseren Wünschen errichtet haben, ging es nun darum, dass der Held auch springen kann. Die Programmierung haben wir uns wesentlich leichter vorgestellt, also haben wir angefangen aus mehreren Quellen Informationen zu gewinnen. Zunächst haben wir in dem Greenfootbuch nach einer passenden Erklärung gesucht. Tatsächlich gab es aber dort nur eine Seite, die auf ein gespeichertes Projekt im Greenfoot-Ordner verwies. Also  versuchten wir dieses dort zu finden, hatten aber keinen Erfolg. Aus diesem Grund googelten wir nach anderen Projekten, die auch das Konzept eines „Jump‘n Run“s verfolgten. Damit wurden wir zwar relativ schnell fündig, blickten aber nicht durch die Programmierung des Erstellers der Spiele. 
 
@@ -152,7 +148,6 @@ Heldens.
 <details>
 <summary>29.01.2019:</summary>
 
-**29.01.2019:**
 
 Am Anfang dieser Stunde testeten wir also jegliche Möglichkeiten für einen Sprung aus. Dafür hatten wir dann mehrere Überlegungen: 
 1. Wie können wir unseren Helden mit einer bestimmten Höhe und Schnelligkeit springen lassen? 
@@ -178,7 +173,6 @@ Für letzteres dachten wir über eine Art timer nach, der den Held daran hindert
 <details>
 <summary>04.02.2019:</summary>
 
-**04.02.2019:**
 
 Nach der ausgiebigen Planung prüften wir alle drei Möglichkeiten: 
 * Dass der Held schneller hochspringt haben wir ausgeschlossen, da es die Figur nicht nur schwerer steuern                                   lässt, sondern auch zu unnäürlich aussehen lässt. 
@@ -194,7 +188,7 @@ Also haben wir den Sprung mithilfe des Timers optimiert und auch die Flughöhe v
 <details>
 <summary>12.02.2019:</summary>
 
-**12.02.2019:**
+
 
 Da wir noch nicht zufrieden mit unserem Parcour waren und uns noch etwas dynamisches gefehlt hat, was sich konstant bewegt, haben wir uns in dieser Stunde genau darüber Gedanken gemacht. Wir entschieden uns für ein Hackbällchen, dass als bewegliche Plattform auch zum Raufspringen für den Helden geeignet ist. Auch hier war unser Ziel wieder leichter gesagt als getan. Unsere Probleme lagen zum einen darin, dass sich der Ball konstant nach oben und unten bewegen soll und an einer bestimmten Stelle (nicht am Spielrand) wieder umdrehen soll ohne dabei seine Blickrichtung zu ändern, sodass die flache Fläche immer nach oben gerichtet ist. Zum anderen soll sich das Hackbällche ohne aktive Betätigung bewegen und nicht stehen bleiben. 
 In unserem Fall fing es entweder garnicht an sich zu bewegen oder flog über dan Spielrand nach oben oder nach unten heraus. 
@@ -207,7 +201,6 @@ Nach mehrmaligen Versuchen bewegte sich zwar das Bällchen an der oberen Stelle,
 <details>
 <summary>19.02.2019:</summary>
 
-**19.02.2019:**
 
 Nach erneutem Recherchieren zu Hause, waren wir in dieser Stunde in der Lage, das Hackbällchen zu dem mehrfachen Durchlaufen der Programmierung zu bringen. Also hat sich das Hackbällchen endlich kontinuierlich von oben nach unten bewegt. In dieser Stunde war für uns auch wichtig, an welchen Stellen sich das Hack bewegt. Dabei mussten wir beachten, dass der Held genug Platz hat, sich zu bewegen, aber es auch von der Sprunghöhe schafft, auf die Plattform zu springen. Zusätzlich dazu müssten wir darauf achten, dass das Bällchen nur so hoch fliegt, dass der Kopf des Heldens, wenn er während der Bewegung darauf stehen bleibt, nicht die obere Spielkante berührt. Nach den vielen Einstellungen zu dieser Bewegung, war die Programmierung für das Hackbällchen letztendlich geschafft. 
 
@@ -220,7 +213,6 @@ Unser nächster Schritt war die Programmierung, dass der Held auch wirklich auf 
 <details>
 <summary>25.02.2019:</summary>
 
-**25.02.2019:**
 
 Die aufgeschriebenen Überlegungen von zu Hause konnten heute getestet werden. Wir haben es mit mehreren Varianten unserer Grunidee versucht (Gravitation aus, wenn Held Plattform berührt), doch keine dieser Möglichkeiten funktionierte nach unseren Vorstellungen. 
 Entweder schaffte es der Held garnicht mehr zu springen, denn schließlich stand er von Anfang auf einer Plattform und durch einen Programmierfehler wurde der gesamte Sprungvorgang ausgestellt, also auch das Hochspringen an sich. 
@@ -235,9 +227,6 @@ Aber auch wenn der Held springen konnte und sogar genug Platz über seinem Kopf 
 <details>
 <summary>26.02.2019:</summary>
 
-
-**26.02.2019:**
-
 Heute war uns wichtig, die Probleme aus letzter Stunde endlich zub beseitigen. Das Problem war, dass auch alle Überlegungen und Codes von zu Hause keine Besserung brachten und wir tatsächlich eine große Programmierpause einlegen mussten. Nachdem wir vieles ausgetestet haben, aber nichts funktioniert hat, wurde alles noch schlimmer, da selbst die einfachen Steuerungen genauso wie der Sprung nicht mehr funktionstüchtig waren. Der Grund war folgender: durch die vielen Codes, die wir getestet haben, wurden die Klassen so voll, dass viele gegeneinandergearbeitet haben oder einfach schlichtweg garnicht mehr funktionierten. Also mussten wir uns diese Stunde vor allem auf eine gute Strukturierung konzentrieren und wichtige und nicht wichtige Codes voneinander zu trennen und auch vieles zu löschen. Durch die ganzen Testprogrammierungen durchzublicken war ziemlich schwierig und auch zu sehen, welche von denen sinnvoll war und funktioniert hat und welche nicht. Wir haben uns also dazu entschieden, die gesamte Programmierung zu kommentieren, sodass sie nichts mehr bewirkt. Aus technischen Grpnden haben wir auch eine neue Heldenklasse entworfen, da selbst das benutzte Bild nicht mehr nach unseren Vorstellungen aussah. Dann haben wir nacheinander kleinste Codes wieder benutzungsfähig gemacht. Stück für Stück haben wir also alles gefiltert, bis wir wieder nur die nötigsten Programmierungen hatten. Mit dem Problem des Plattformlaufens sind wir aber immernoch nicht vorangeschritten. 
 
 </details>
@@ -247,8 +236,6 @@ Heute war uns wichtig, die Probleme aus letzter Stunde endlich zub beseitigen. D
 <details>
 <summary>04.03.2019:</summary>
 
-
-**04.03.2019:**
 
 Nachdem wir unsere Klassen also „aufgeräumt“ haben, versuchten wir uns heute weiter an unserem Plattformproblem. Wir mussten also überlegen, wie der Held nur an seinem Fuß, also da wo er die Plattform auch berühren würde, gesteuert wird, damit er eben nicht an der Decke hängen bleibt, wenn er eine Plattform von unten berührt. Wir haben uns zwei Lösungen überlegt : 
 1. Wir müssen in dem Helden einen Punkt festsetzen, der den Kontakt prüft, und eben diesen in den Fuß setzen. 
@@ -264,9 +251,6 @@ Für diesen Punkt bräuchten wir ein ganz kleines Objekt und haben uns deshalb f
 <details>
 <summary>05.03.2019:</summary>
 
-
-**05.03.2019:**
-
 Mit unseren gestrigen Problemen starteten wir die heutige Stunde mit der Rekonstruktion der Bewegungen des Helden. Trotz der Umstellungen des Codes für die Bewegungen auf die Kartoffel, funktionierte nichts. Also standen wir vor einem großen Problem: der Held konnte zu diesem Zeitpunkt nichts machen, also konnten wir weder die vorangegangenen Einstellungen probieren, noch konnten wir weiter arbeiten. Ein weiteres Problem war, dass die Kartoffel nicht mehr an dem Helden hing. Also bestand der Hauptteil dieser Stunde darin, den Fehler zu finden.  
 Gegen Ende haben wir ihn entdeckt: wir haben versehentlich einen zweiten Helden in die Welt gesetzt, der aber nicht zu sehen war, weil er außerhalb der Spielwelten war. Folglich war die Kaartoffel nicht mehr an dewm sichtbaren Helden, sonder an dem anderen und damit waren die Bewegungsabläufe auch nicht mehr funktionstüchtig. Nach dem Löschen dieses Helden hat wenigstens die Steuerung mit dem Spung geklappt, aber immernoch nicht fehlerfrei, denn es ist immernoch der Held, der die Gravitation bei Berührung beeinflusst und nicht die Kartoffel. Wenn also der Held die Plattformen berührt, kann er nicht fallen. 
 
@@ -277,9 +261,6 @@ Gegen Ende haben wir ihn entdeckt: wir haben versehentlich einen zweiten Helden 
 <details>
 <summary>18.03.2019:</summary>
 
-
-**18.03.2019:**
-
 Da wir mit der Problematik nicht vorangekommen sind, haben wir uns erstmal entschlossen, eines der ersten Probleme zu lösen, das wir noch hatten. Dies bestand darin, dass der Held immer in eine Richtung schaut und auch bei Richtungsänderung immer nach rechts gerichtet ist. Dieses Problem haben wir gelöst, indem wir für den Helden zwei Bilder eingestellt haben: Das nach rechts gedrehte Bild wird verwendet, wenn man die Pfeiltasten nach rechts drückt und das linke Bild wird sichtbar, wenn man die Pfeiltaste nach links drückt. Dafür mussten wir das zweite Bild wieder zuschneiden und spiegeln. 
 
 </details>
@@ -288,9 +269,6 @@ Da wir mit der Problematik nicht vorangekommen sind, haben wir uns erstmal entsc
 
 <details>
 <summary>25.03.2019:</summary>
-
-
-**25.03.2019:**
 
 In dieser Stunde haben wir versucht, den Parcour zu optimieren. Das Problem war nämlich, dass der Held nicht durch die Lücke zwischen den Steinen gefallen ist. Wir vermuteten, dass dies daran liegt, dass der Held einen zu großen unsichtbaren Bildrand hat und er somit zu breit für die Lücke war. Also haben wir ihn kleiner ausgeschnitten und erneut versucht, aber auch in diesem Fall gab es keine Verbesserung. Folglich könnte auch dieses Problem eventuell nur gelöst werden, wenn tatsächlich nur die Kartoffel darüber entscheidet, ob der Held nach unten fallen soll oder nicht. Solange der Held die Berührung mit einer Plattform prüft, ist er zu breit und berührt in der doch relativen Lücke die ganze Zeit eine Fliese, weshalb die Gravitation die ganze Zeit 
 ausgeschaltet ist. 
@@ -302,7 +280,5 @@ ausgeschaltet ist.
 <details>
 <summary>26.03.2019:</summary>
 
-
-**26.03.2019:**
 
 </details>
