@@ -145,6 +145,7 @@ Heldens.
 Am Anfang dieser Stunde testeten wir also jegliche Möglichkeiten für einen Sprung aus. Dafür hatten wir dann mehrere Überlegungen: 
 1. Wie können wir unseren Helden mit einer bestimmten Höhe und Schnelligkeit springen lassen? 
 2. Wie kommt er dort wieder herunter? Nutzen wir dafür die tatsächliche Gravitation oder gibt es andere Möglichkeiten? 
+
 Nach mehreren Versuchen sprang der Held zwar nach oben, aber blieb an der Stelle dann stehen. Also haben wir den Fall ohne tatsächliche Gravitation programmiert, sodass der Held ohne physikalische Formeln wieder nach unten fällt, wobei der Sprung an sich viel zu schnell passierte. Die Zeit in der Luft war folglich also viel zu kurz und es wirkte, als würde der Held zu schnell nach unten gezogen werden. Also hatten wir das Modell des Sprunges, aber weder die Höhe, noch die Schnelligkeit war nach unseren Vorstellungen. 
 
 </details>
