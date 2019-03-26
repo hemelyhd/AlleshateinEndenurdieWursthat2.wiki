@@ -199,8 +199,11 @@ Aber auch wenn der Held springen konnte und sogar genug Platz über seinem Kopf 
 
 
 </details>
+
 **26.02.2019:**
-Kopf klebt an Fliese 
+
+Heute war uns wichtig, die Probleme aus letzter Stunde endlich zub beseitigen. Das Problem war, dass auch alle Überlegungen und Codes von zu Hause keine Besserung brachten und wir tatsächlich eine große Programmierpause einlegen mussten. Nachdem wir vieles ausgetestet haben, aber nichts funktioniert hat, wurde alles noch schlimmer, da selbst die einfachen Steuerungen genauso wie der Sprung nicht mehr funktionstüchtig waren. Der Grund war folgender: durch die vielen Codes, die wir getestet haben, wurden die Klassen so voll, dass viele gegeneinandergearbeitet haben oder einfach schlichtweg garnicht mehr funktionierten. Also mussten wir uns diese Stunde vor allem auf eine gute Strukturierung konzentrieren und wichtige und nicht wichtige Codes voneinander zu trennen und auch vieles zu löschen. Durch die ganzen Testprogrammierungen durchzublicken war ziemlich schwierig und auch zu sehen, welche von denen sinnvoll war und funktioniert hat und welche nicht. Wir haben uns also dazu entschieden, die gesamte Programmierung zu kommentieren, sodass sie nichts mehr bewirkt. Aus technischen Grpnden haben wir auch eine neue Heldenklasse entworfen, da selbst das benutzte Bild nicht mehr nach unseren Vorstellungen aussah. Dann haben wir nacheinander kleinste Codes wieder benutzungsfähig gemacht. 
+
 **04.03.2019:**
 
 **05.03.2019:**
