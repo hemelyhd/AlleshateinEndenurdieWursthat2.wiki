@@ -55,10 +55,29 @@ Sausage
 Pig
 (x,x)
 Hack
-(x,x)
+(x,x) 4x
 Plate 
 (x,x)
 
 ### <a name="4"></a>Schritt 4: 
-Nun werden die Actorklassen programmiert. Um erstmal ein Spielfeld zu erstellen, wird zuerst der Actor Brick programmiert. Die Bricks wurden in der MyWorld bereits am richtigen Ort positioniert, nun wird die richtige Größe festgelegt
- 
+Nun werden die Actorklassen programmiert. Um erstmal ein Spielfeld zu erstellen, wird zuerst der Actor Brick programmiert. Die Bricks wurden in der MyWorld bereits am richtigen Ort positioniert, nun wird die richtige Größe festgelegt.
+Hier sieht man die dafür genutzte Programmierung. Greenfoot wird aufgefordert das Bild "Bimage", also das Bild für die Bricks in einer Größe von 150 Längeeinheiten und 25 Höheeinheiten in die Welt zu setzen. 
+
+<img width="205" alt="Bildschirmfoto 2019-04-10 um 11 50 26" src="https://user-images.githubusercontent.com/43174249/55869610-23bfdd80-5b87-11e9-8c02-b43ab4ddf481.png">
+
+Das gleiche geschieht nun auch für den Teller in der passenden Größe (scale 250,50).
+<img width="202" alt="Bildschirmfoto 2019-04-10 um 11 58 16" src="https://user-images.githubusercontent.com/43174249/55870019-fde70880-5b87-11e9-999b-88e980d3a34a.png">
+
+Anschließend wird auch die Größe der Wurst in der Sausage Klasse auf 100,90 eingestellt. Außerdem wird das Objekt mit dem Befehl turn(199) um 199 Grad gedreht, damit die Wurst auf dem Teller liegt. 
+
+<img width="214" alt="Bildschirmfoto 2019-04-10 um 12 01 04" src="https://user-images.githubusercontent.com/43174249/55870217-60400900-5b88-11e9-94d1-a6616660b9b9.png">
+
+Als nächstes wird das erste sich bewegende Objekt in die Welt gesetzt: die Hackbällchen. Hierfür wurden bereits 4 Stück in MyWorld vorbereitet. Nun sollen diese sich während des Spielens durchgehend von oben nach unten bewegen. Erst einmal muss das Bild mit auf dem Computer zurechtgeschnitten werden. Dann wird wieder mit der scale Methode in der Hack Klasse eine Größe von 250,175 eingestellt. 
+<img width="211" alt="Bildschirmfoto 2019-04-10 um 13 21 26" src="https://user-images.githubusercontent.com/43174249/55874835-d5fda200-5b93-11e9-9029-96657e1d6565.png">
+
+Nun wird die gleichförmige Bewegung der Hackbälle programmiert. Dafür erstellt man eine public void methode mit vier if- Fällen und fügt im Constructor der Hack Klasse "boolean top = false" hinzu, es wird hier also nach etwas gefragt. 
+<img width="234" alt="Bildschirmfoto 2019-04-10 um 13 43 37" src="https://user-images.githubusercontent.com/43174249/55875954-b1ef9000-5b96-11e9-8302-71f66e985c62.png">
+Berührt das Hack die Y-Koordinate 150, ist top = false, er ist nicht oben, daraus folgt eine setLocation Methode für die jeweiligen Koordinaten, auf der sich der Actor befindet, plus 3 nach Oben auf der Y-Koordinate, der Actor bewegt sich also nach oben. 
+Berührt das Hack die Y-Koordinate 450, it top = true, der Actor ist oben angekommen. Darauf folgt wieder die gleiche setLocation Methode, nur mit zusätzlich -3 auf der Y-Koordinate, der Actor bewegt sich nach unten. Somit entsteht ein konstanter Bewegungszyklus. 
+
+Als nächstes wird
