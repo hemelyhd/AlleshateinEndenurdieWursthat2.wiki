@@ -66,6 +66,7 @@ Hier sieht man die dafür genutzte Programmierung. Greenfoot wird aufgefordert d
 <img width="205" alt="Bildschirmfoto 2019-04-10 um 11 50 26" src="https://user-images.githubusercontent.com/43174249/55869610-23bfdd80-5b87-11e9-8c02-b43ab4ddf481.png">
 
 Das gleiche geschieht nun auch für den Teller in der passenden Größe (scale 250,50).
+
 <img width="202" alt="Bildschirmfoto 2019-04-10 um 11 58 16" src="https://user-images.githubusercontent.com/43174249/55870019-fde70880-5b87-11e9-999b-88e980d3a34a.png">
 
 Anschließend wird auch die Größe der Wurst in der Sausage Klasse auf 100,90 eingestellt. Außerdem wird das Objekt mit dem Befehl turn(199) um 199 Grad gedreht, damit die Wurst auf dem Teller liegt. 
@@ -73,6 +74,7 @@ Anschließend wird auch die Größe der Wurst in der Sausage Klasse auf 100,90 e
 <img width="214" alt="Bildschirmfoto 2019-04-10 um 12 01 04" src="https://user-images.githubusercontent.com/43174249/55870217-60400900-5b88-11e9-94d1-a6616660b9b9.png">
 
 Als nächstes wird das erste sich bewegende Objekt in die Welt gesetzt: die Hackbällchen. Hierfür wurden bereits 4 Stück in MyWorld vorbereitet. Nun sollen diese sich während des Spielens durchgehend von oben nach unten bewegen. Erst einmal muss das Bild mit auf dem Computer zurechtgeschnitten werden. Dann wird wieder mit der scale Methode in der Hack Klasse eine Größe von 250,175 eingestellt. 
+
 <img width="211" alt="Bildschirmfoto 2019-04-10 um 13 21 26" src="https://user-images.githubusercontent.com/43174249/55874835-d5fda200-5b93-11e9-9029-96657e1d6565.png">
 
 Nun wird die gleichförmige Bewegung der Hackbälle programmiert. Dafür erstellt man eine public void methode mit vier if- Fällen und fügt im Constructor der Hack Klasse "boolean top = false" hinzu, es wird hier also nach etwas gefragt. 
@@ -80,4 +82,21 @@ Nun wird die gleichförmige Bewegung der Hackbälle programmiert. Dafür erstell
 Berührt das Hack die Y-Koordinate 150, ist top = false, er ist nicht oben, daraus folgt eine setLocation Methode für die jeweiligen Koordinaten, auf der sich der Actor befindet, plus 3 nach Oben auf der Y-Koordinate, der Actor bewegt sich also nach oben. 
 Berührt das Hack die Y-Koordinate 450, it top = true, der Actor ist oben angekommen. Darauf folgt wieder die gleiche setLocation Methode, nur mit zusätzlich -3 auf der Y-Koordinate, der Actor bewegt sich nach unten. Somit entsteht ein konstanter Bewegungszyklus. 
 
-Als nächstes wird
+Als nächstes wird der zu steuernde Held programmiert. Dessen Größe wird auf 150, 150 eingestellt. 
+
+<img width="209" alt="Bildschirmfoto 2019-04-10 um 14 39 37" src="https://user-images.githubusercontent.com/43174249/55879263-7d7fd200-5b9e-11e9-8896-67d2aa8acd38.png">
+
+Obwohl der Held der Protagonist des Spiels ist, liegt die hauptsächliche Programmierung in einem Pixel an seinem Fuss, der als Fuss eine eigene Klasse erhalten hat. Dieser bestimmte Held(Fuss fuss) ist an diesen bestimmten Fuss gekoppelt, dies wird auch im Constructor als private Fuss myfuss festgehalten.
+
+<img width="143" alt="Bildschirmfoto 2019-04-10 um 14 41 09" src="https://user-images.githubusercontent.com/43174249/55879351-b5871500-5b9e-11e9-8b05-6a56199532a1.png">
+
+Nun wird eine public void act Methode angelegt, die zum einen zur Methode rechtsundlinks(), die als nächstes erklärt wird, und die Information beinhaltet in welchem Verhältnis Held und Fuss zueinander stehen. Durch den setLocation wird die genaue Position des an den Held gekoppelten Fußes bestimmt.
+
+<img width="301" alt="Bildschirmfoto 2019-04-10 um 14 47 25" src="https://user-images.githubusercontent.com/43174249/55879719-9341c700-5b9f-11e9-9832-128bae5ab243.png">
+
+Anschließend wird unter der Methode rechstundlinks() die Erscheinung des Heldes zu den zwei Zuständen festgelegt. Dafür wird in einer If Methode festgelegt, dass wenn die rechte Pfeiltaste gedrückt wird (sprich eine Bewegung nach rechts erfolgen soll (die Bewegung an sich wird im Fuss erst festgelegt!)) mit setImage das Bild "Male Hero..." erstellt werden soll.  
+<img width="232" alt="Bildschirmfoto 2019-04-10 um 14 57 05" src="https://user-images.githubusercontent.com/43174249/55880425-f3853880-5ba0-11e9-9bdc-857ed8d54167.png">
+
+Wenn sich der Held nach links bewegt, also wenn die linke Pfeiltaste gedrückt ist, so soll ein anderes Bild erscheinen, nämlich die gespiegelte Version "malehero2". Dieser ist nach links gewendet, wodurch die Bewegung natürlicher scheint. 
+
+<img width="252" alt="Bildschirmfoto 2019-04-10 um 14 56 07" src="https://user-images.githubusercontent.com/43174249/55880646-6c849000-5ba1-11e9-9b23-adf4043bc38a.png">
