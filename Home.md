@@ -38,7 +38,7 @@ Dies sind die Quellen der Bilder der Klassen:
 * Teller (Plate) < http://www.pngmart.com/files/8/White-Plate-PNG-HD.png
 
 
-### <a name="3“></a>Schritt 3:
+### <a name="3"></a>Schritt 3:
 
 Nun werden die Objekte unter der prepare() Methode von MyWorld in der Welt festgesetzt, damit sie beim starten des Spiels direkt auf der gewünschten Position stehen. 
 Mit dem Befehl addObject wird nun die Welt beim Neustart aufgefordert dieses Objekt in die Welt einzubauen. 
@@ -100,3 +100,16 @@ Anschließend wird unter der Methode rechstundlinks() die Erscheinung des Heldes
 Wenn sich der Held nach links bewegt, also wenn die linke Pfeiltaste gedrückt ist, so soll ein anderes Bild erscheinen, nämlich die gespiegelte Version "malehero2". Dieser ist nach links gewendet, wodurch die Bewegung natürlicher scheint. 
 
 <img width="252" alt="Bildschirmfoto 2019-04-10 um 14 56 07" src="https://user-images.githubusercontent.com/43174249/55880646-6c849000-5ba1-11e9-9b23-adf4043bc38a.png">
+
+Nun folgt die Klasse für den Fuss. Als erstes wird auch hier die richtige Größe eingestellt. Da der Fuss als sichtbares Objekt keine Bedeutung hat, wird hier eine Größe von einem Pixel also 1,1 eingegeben. 
+<img width="210" alt="Bildschirmfoto 2019-04-10 um 15 20 25" src="https://user-images.githubusercontent.com/43174249/55882083-31379080-5ba4-11e9-893a-17846f9be030.png">
+
+Anschließend wird eine public void act Methode angelegt, die zu weiteren Methoden führt. Diese heissen rechtsundlinks(), jump(), fall(), aufBrick(), aufHack() und aufPlate(). 
+In der public void linksundrechts() wird nun die Bewegung des Fusses und somit auch des verankerten Heldens bestimmt. 
+<img width="247" alt="Bildschirmfoto 2019-04-10 um 15 32 54" src="https://user-images.githubusercontent.com/43174249/55883092-f6cef300-5ba5-11e9-8336-91576449adf1.png">
+Diese wird durch einen int Befehl erzeugt der nach der jeweiligen Koordinate fragt, auf der sich der Fuss gerade befindet. Je nach Rechts- oder Linksbewegung werden mit der setLocation Methode der X-Kordinate 4 abgezogen oder hinzugefügt, wodurch sich der Held vertikal bewegt. 
+Nun folgt der Sprung in der Methode jump(). Hier wird, sobald die Leertaste gedrückt wird der Y-Koordinate einen Beschleunigungswert von -10 hinzugefügt. 
+<img width="237" alt="Bildschirmfoto 2019-04-10 um 15 39 48" src="https://user-images.githubusercontent.com/43174249/55883875-5c6faf00-5ba7-11e9-87c6-8a37b12561f9.png">
+
+
+
