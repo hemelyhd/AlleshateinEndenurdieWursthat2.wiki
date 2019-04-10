@@ -95,6 +95,7 @@ Nun wird eine public void act Methode angelegt, die zum einen zur Methode rechts
 <img width="301" alt="Bildschirmfoto 2019-04-10 um 14 47 25" src="https://user-images.githubusercontent.com/43174249/55879719-9341c700-5b9f-11e9-9832-128bae5ab243.png">
 
 Anschließend wird unter der Methode rechstundlinks() die Erscheinung des Heldes zu den zwei Zuständen festgelegt. Dafür wird in einer If Methode festgelegt, dass wenn die rechte Pfeiltaste gedrückt wird (sprich eine Bewegung nach rechts erfolgen soll (die Bewegung an sich wird im Fuss erst festgelegt!)) mit setImage das Bild "Male Hero..." erstellt werden soll.  
+
 <img width="232" alt="Bildschirmfoto 2019-04-10 um 14 57 05" src="https://user-images.githubusercontent.com/43174249/55880425-f3853880-5ba0-11e9-9bdc-857ed8d54167.png">
 
 Wenn sich der Held nach links bewegt, also wenn die linke Pfeiltaste gedrückt ist, so soll ein anderes Bild erscheinen, nämlich die gespiegelte Version "malehero2". Dieser ist nach links gewendet, wodurch die Bewegung natürlicher scheint. 
@@ -102,14 +103,28 @@ Wenn sich der Held nach links bewegt, also wenn die linke Pfeiltaste gedrückt i
 <img width="252" alt="Bildschirmfoto 2019-04-10 um 14 56 07" src="https://user-images.githubusercontent.com/43174249/55880646-6c849000-5ba1-11e9-9b23-adf4043bc38a.png">
 
 Nun folgt die Klasse für den Fuss. Als erstes wird auch hier die richtige Größe eingestellt. Da der Fuss als sichtbares Objekt keine Bedeutung hat, wird hier eine Größe von einem Pixel also 1,1 eingegeben. 
+
 <img width="210" alt="Bildschirmfoto 2019-04-10 um 15 20 25" src="https://user-images.githubusercontent.com/43174249/55882083-31379080-5ba4-11e9-893a-17846f9be030.png">
 
 Anschließend wird eine public void act Methode angelegt, die zu weiteren Methoden führt. Diese heissen rechtsundlinks(), jump(), fall(), aufBrick(), aufHack() und aufPlate(). 
 In der public void linksundrechts() wird nun die Bewegung des Fusses und somit auch des verankerten Heldens bestimmt. 
+
 <img width="247" alt="Bildschirmfoto 2019-04-10 um 15 32 54" src="https://user-images.githubusercontent.com/43174249/55883092-f6cef300-5ba5-11e9-8336-91576449adf1.png">
+
 Diese wird durch einen int Befehl erzeugt der nach der jeweiligen Koordinate fragt, auf der sich der Fuss gerade befindet. Je nach Rechts- oder Linksbewegung werden mit der setLocation Methode der X-Kordinate 4 abgezogen oder hinzugefügt, wodurch sich der Held vertikal bewegt. 
 Nun folgt der Sprung in der Methode jump(). Hier wird, sobald die Leertaste gedrückt wird der Y-Koordinate einen Beschleunigungswert von -10 hinzugefügt. 
+
 <img width="237" alt="Bildschirmfoto 2019-04-10 um 15 39 48" src="https://user-images.githubusercontent.com/43174249/55883875-5c6faf00-5ba7-11e9-87c6-8a37b12561f9.png">
 
+In der nächsten Methode, der public void fall() Methode wird eine Gravitationskraft erstellt. 
+In den drei If Methoden für Brick, Hack und Plate, also auf Objekten, auf denen der Held stehen soll, wird dem Actor nun gesagt, dass wenn er diese jeweils nicht berührt, boden = false ist, also er nicht den Boden berührt und fällt. Ist boden = fall, so setzt in der nächsten Methode die Gravitationskraft ein. Es wird der Y-Koordninate der jeweiligen Koordinaten des Actors eine zusätzliche Beschleunigung zugefügt, die aus YSpeed und Gravity besteht, die beide jeweils auch noch im Constructor verankert sind, zusammen mit der Frage nach dem boden mit boolean. 
+
+<img width="321" alt="Bildschirmfoto 2019-04-10 um 19 02 35" src="https://user-images.githubusercontent.com/43174249/55898615-48d24180-5bc3-11e9-9361-b6d91b2ad387.png">
+
+<img width="748" alt="Bildschirmfoto 2019-04-10 um 19 04 33" src="https://user-images.githubusercontent.com/43174249/55898730-8040ee00-5bc3-11e9-992c-80ced00d3138.png">
+
+In den folgenen drei Methode wird dann festgehalten, dass wenn der Actor den Brick, die Plate oder das Hack berührt also auf ihm steht, boden = true ist, und somit keine Gravitationskraft wirkt. 
+
+<img width="454" alt="Bildschirmfoto 2019-04-10 um 19 07 02" src="https://user-images.githubusercontent.com/43174249/55898899-d7df5980-5bc3-11e9-9a8f-049d198645a2.png">
 
 
