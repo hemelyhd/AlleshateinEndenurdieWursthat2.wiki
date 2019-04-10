@@ -78,7 +78,9 @@ Als nächstes wird das erste sich bewegende Objekt in die Welt gesetzt: die Hack
 <img width="211" alt="Bildschirmfoto 2019-04-10 um 13 21 26" src="https://user-images.githubusercontent.com/43174249/55874835-d5fda200-5b93-11e9-9029-96657e1d6565.png">
 
 Nun wird die gleichförmige Bewegung der Hackbälle programmiert. Dafür erstellt man eine public void methode mit vier if- Fällen und fügt im Constructor der Hack Klasse "boolean top = false" hinzu, es wird hier also nach etwas gefragt. 
+
 <img width="234" alt="Bildschirmfoto 2019-04-10 um 13 43 37" src="https://user-images.githubusercontent.com/43174249/55875954-b1ef9000-5b96-11e9-8302-71f66e985c62.png">
+
 Berührt das Hack die Y-Koordinate 150, ist top = false, er ist nicht oben, daraus folgt eine setLocation Methode für die jeweiligen Koordinaten, auf der sich der Actor befindet, plus 3 nach Oben auf der Y-Koordinate, der Actor bewegt sich also nach oben. 
 Berührt das Hack die Y-Koordinate 450, it top = true, der Actor ist oben angekommen. Darauf folgt wieder die gleiche setLocation Methode, nur mit zusätzlich -3 auf der Y-Koordinate, der Actor bewegt sich nach unten. Somit entsteht ein konstanter Bewegungszyklus. 
 
