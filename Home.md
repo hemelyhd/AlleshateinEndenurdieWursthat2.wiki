@@ -129,4 +129,6 @@ In den folgenen drei Methode wird dann festgehalten, dass wenn der Actor den Bri
 
 <img width="454" alt="Bildschirmfoto 2019-04-10 um 19 07 02" src="https://user-images.githubusercontent.com/43174249/55898899-d7df5980-5bc3-11e9-9a8f-049d198645a2.png">
 
+Um schlussendlich das Ende des Spiels zu programmieren, muss durch die Berührung von Fuss und Sausage das Schwein erzeugt werden. Dies wird durch eine If Methode zusammen mit einer setImage Methode realisiert. 
 
+<img width="438" alt="Bildschirmfoto 2019-04-11 um 19 32 20" src="https://user-images.githubusercontent.com/43174249/55978670-9963a080-5c90-11e9-98d0-309ab2ce18f7.png">
