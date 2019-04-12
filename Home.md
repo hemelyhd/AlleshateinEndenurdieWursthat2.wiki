@@ -1,4 +1,4 @@
-Welcome to the AlleshateinEndenurdieWursthat2 wiki!
+Neutraler Blog für "Alles hat ein Ende nur die Wurst hat 2"
 
 Das Endergebnis soll ein Singleplayer Spiel sein, in dem es darum geht, den laufenden und springenden Helden über das vertikale Labyrinth an den Hindernissen und Fallmöglichkeiten zur Wurst zu führen. Ist diese erreicht, verwandelt der vegane Aktivistenheld sie wieder zurück in ein Schwein und ein Leben ist gerettet. 
 
