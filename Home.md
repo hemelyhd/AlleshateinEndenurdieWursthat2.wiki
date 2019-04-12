@@ -120,3 +120,4 @@ Um schlussendlich das Ende des Spiels zu programmieren, muss durch die Berührun
 <img width="571" alt="Bildschirmfoto 2019-04-12 um 12 53 17" src="https://user-images.githubusercontent.com/43174249/56032269-04a98300-5d22-11e9-888d-eee377c85206.png">
 
 <img width="438" alt="Bildschirmfoto 2019-04-11 um 19 32 20" src="https://user-images.githubusercontent.com/43174249/55978670-9963a080-5c90-11e9-98d0-309ab2ce18f7.png">
+
