@@ -94,13 +94,11 @@ Nun wird eine public void act Methode angelegt, die zum einen zur Methode rechts
 
 <img width="301" alt="Bildschirmfoto 2019-04-10 um 14 47 25" src="https://user-images.githubusercontent.com/43174249/55879719-9341c700-5b9f-11e9-9832-128bae5ab243.png">
 
-Anschließend wird unter der Methode rechstundlinks() die Erscheinung des Heldes zu den zwei Zuständen festgelegt. Dafür wird in einer If Methode festgelegt, dass wenn die rechte Pfeiltaste gedrückt wird (sprich eine Bewegung nach rechts erfolgen soll (die Bewegung an sich wird im Fuss erst festgelegt!)) mit setImage das Bild "Male Hero..." erstellt werden soll.  
-
-<img width="232" alt="Bildschirmfoto 2019-04-10 um 14 57 05" src="https://user-images.githubusercontent.com/43174249/55880425-f3853880-5ba0-11e9-9bdc-857ed8d54167.png">
+Anschließend wird unter der Methode rechstundlinks() die Erscheinung des Heldes zu den zwei Zuständen festgelegt. Dafür wird in einer If Methode festgelegt, dass wenn die rechte Pfeiltaste gedrückt wird (sprich eine Bewegung nach rechts erfolgen soll (die Bewegung an sich wird im Fuss erst festgelegt!)) mit setImage das Bild "Male Hero..." erstellt werden soll. 
 
 Wenn sich der Held nach links bewegt, also wenn die linke Pfeiltaste gedrückt ist, so soll ein anderes Bild erscheinen, nämlich die gespiegelte Version "malehero2". Dieser ist nach links gewendet, wodurch die Bewegung natürlicher scheint. 
 
-<img width="252" alt="Bildschirmfoto 2019-04-10 um 14 56 07" src="https://user-images.githubusercontent.com/43174249/55880646-6c849000-5ba1-11e9-9b23-adf4043bc38a.png">
+<img width="556" alt="Bildschirmfoto 2019-04-12 um 12 18 27" src="https://user-images.githubusercontent.com/43174249/56030431-1dfc0080-5d1d-11e9-8aca-a2df7fe020a7.png">
 
 Nun folgt die Klasse für den Fuss. Als erstes wird auch hier die richtige Größe eingestellt. Da der Fuss als sichtbares Objekt keine Bedeutung hat, wird hier eine Größe von einem Pixel also 1,1 eingegeben. 
 
@@ -133,6 +131,8 @@ Berührt der Held den Boden, muss er von seiner Startposition erneuert beginnen.
 
 <img width="434" alt="Bildschirmfoto 2019-04-12 um 11 42 42" src="https://user-images.githubusercontent.com/43174249/56028287-1c7c0980-5d18-11e9-88c8-053f085af066.png">
 
-Um schlussendlich das Ende des Spiels zu programmieren, muss durch die Berührung von Fuss und Sausage das Schwein erzeugt werden. Dies wird durch eine If Methode zusammen mit einer setImage Methode realisiert. 
+Um schlussendlich das Ende des Spiels zu programmieren, muss durch die Berührung von Fuss und Sausage das Schwein erzeugt werden. Dies wird durch eine If Methode in der Fuss Klasse zusammen mit einer setImage Methode realisiert. In der Pig Klasse wird außerdem wieder die Größe des Schweins mit der scale Methode auf 150,150 festgelegt.
+ 
+<img width="571" alt="Bildschirmfoto 2019-04-12 um 12 53 17" src="https://user-images.githubusercontent.com/43174249/56032269-04a98300-5d22-11e9-888d-eee377c85206.png">
 
 <img width="438" alt="Bildschirmfoto 2019-04-11 um 19 32 20" src="https://user-images.githubusercontent.com/43174249/55978670-9963a080-5c90-11e9-98d0-309ab2ce18f7.png">
