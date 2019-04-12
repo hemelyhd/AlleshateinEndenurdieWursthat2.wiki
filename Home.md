@@ -21,8 +21,6 @@ Zunächst wird ein Spielhintergrund erstellt, auf dem die Spielkomponenten agier
 Anschließend wird die Größe des Spielfeldes festgelegt. Das sich der Actor sowohl vertikal als auch horizontal bewegt, muss es Rechteck in einer Größe von ____ sein, diese wird im Constructur von MyWorld festgelegt. 
 
 
-———— bildschirmfoto—
-
 Desweiteren wird unter der Methode prepare() in MyWorld diese dadarauf vorbereitet alle Objekte bei Erstellung der Welt an den richtigen Ort zu setzen. Mehr dazu in Schritt 2
 
 ### <a name="2"></a>Schritt 2: 
