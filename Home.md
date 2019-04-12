@@ -18,7 +18,7 @@ Bei diesem Spiel handelt es sich um die Fortsetzung von unserem erstes Spiel, de
 ### <a name="1"></a>Schritt 1: 
 
 Zunächst wird ein Spielhintergrund erstellt, auf dem die Spielkomponenten agieren können. Es handelt sich hierbei um ein trostloses graues Feld, was erst einmal einen Kontrast zum fröhlichen Weltraum im ersten Spiel bildet, der Spieler weiß nicht, was auf ihn zukommt. Um dieses Bild zu erstellen, wird in der Klasse von MyWorld das Bild des trostlosen Feldes von Google als Hintergrund ausgewählt.  
-Anschließend wird die Größe des Spielfeldes festgelegt. Das sich der Actor sowohl vertikal als auch horizontal bewegt, muss es Rechteck in einer Größe von ____ sein, diese wird im Constructur von MyWorld festgelegt. 
+Anschließend wird die Größe des Spielfeldes festgelegt. Das sich der Actor sowohl vertikal als auch horizontal bewegt, muss es Rechteck in einer Größe von 900,300 sein, diese wird im Constructur von MyWorld festgelegt. 
 
 
 Desweiteren wird unter der Methode prepare() in MyWorld diese dadarauf vorbereitet alle Objekte bei Erstellung der Welt an den richtigen Ort zu setzen. Mehr dazu in Schritt 2
@@ -39,23 +39,7 @@ Dies sind die Quellen der Bilder der Klassen:
 ### <a name="3"></a>Schritt 3:
 
 Nun werden die Objekte unter der prepare() Methode von MyWorld in der Welt festgesetzt, damit sie beim starten des Spiels direkt auf der gewünschten Position stehen. 
-Mit dem Befehl addObject wird nun die Welt beim Neustart aufgefordert dieses Objekt in die Welt einzubauen. 
-Brick
-Die 14 Bricks, die Steinplatten werden wie Baustein nebeneinander und übereinander positioniert. 
-(x,x) 14x
-Held
-(x,x)
-Fuss
-Dieses eine pixelgroße Objekt ist an den Fuss des Helden gekoppelt.
-(x,x)
-Sausage
-(x,x)
-Pig
-(x,x)
-Hack
-(x,x) 4x
-Plate 
-(x,x)
+Mit dem Befehl addObject wird nun die Welt beim Neustart aufgefordert dieses Objekt in die Welt einzubauen. So entstehen 14 Bricks, 4 Hackbällchen, ein Held, eine Sausage, und ein Plate, später außerdem ein Pig. 
 
 ### <a name="4"></a>Schritt 4: 
 Nun werden die Actorklassen programmiert. Um erstmal ein Spielfeld zu erstellen, wird zuerst der Actor Brick programmiert. Die Bricks wurden in der MyWorld bereits am richtigen Ort positioniert, nun wird die richtige Größe festgelegt.
