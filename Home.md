@@ -113,13 +113,15 @@ In der public void linksundrechts() wird nun die Bewegung des Fusses und somit a
 
 <img width="247" alt="Bildschirmfoto 2019-04-10 um 15 32 54" src="https://user-images.githubusercontent.com/43174249/55883092-f6cef300-5ba5-11e9-8336-91576449adf1.png">
 
-Diese wird durch einen int Befehl erzeugt der nach der jeweiligen Koordinate fragt, auf der sich der Fuss gerade befindet. Je nach Rechts- oder Linksbewegung werden mit der setLocation Methode der X-Kordinate 4 abgezogen oder hinzugefügt, wodurch sich der Held vertikal bewegt. 
+Diese wird durch einen int Befehl erzeugt der nach der jeweiligen Koordinate fragt, auf der sich der Fuss gerade befindet. Je nach Rechts- oder Linksbewegung werden mit der setLocation Methode der X-Kordinate 4 abgezogen oder hinzugefügt, wodurch sich der Held vertikal bewegt. Der Fuss soll sich stets mit den Helden mitbewegen. 
 Nun folgt der Sprung in der Methode jump(). Hier wird, sobald die Leertaste gedrückt wird der Y-Koordinate einen Beschleunigungswert von -10 hinzugefügt. 
 
 <img width="237" alt="Bildschirmfoto 2019-04-10 um 15 39 48" src="https://user-images.githubusercontent.com/43174249/55883875-5c6faf00-5ba7-11e9-87c6-8a37b12561f9.png">
 
 In der nächsten Methode, der public void fall() Methode wird eine Gravitationskraft erstellt. 
 In den drei If Methoden für Brick, Hack und Plate, also auf Objekten, auf denen der Held stehen soll, wird dem Actor nun gesagt, dass wenn er diese jeweils nicht berührt, boden = false ist, also er nicht den Boden berührt und fällt. Ist boden = fall, so setzt in der nächsten Methode die Gravitationskraft ein. Es wird der Y-Koordninate der jeweiligen Koordinaten des Actors eine zusätzliche Beschleunigung zugefügt, die aus YSpeed und Gravity besteht, die beide jeweils auch noch im Constructor verankert sind, zusammen mit der Frage nach dem boden mit boolean. 
+
+<img width="357" alt="Bildschirmfoto 2019-04-12 um 11 27 10" src="https://user-images.githubusercontent.com/43174249/56027348-2d2b8000-5d16-11e9-99b4-7c57a82fb85b.png">
 
 <img width="321" alt="Bildschirmfoto 2019-04-10 um 19 02 35" src="https://user-images.githubusercontent.com/43174249/55898615-48d24180-5bc3-11e9-9361-b6d91b2ad387.png">
 
@@ -128,6 +130,10 @@ In den drei If Methoden für Brick, Hack und Plate, also auf Objekten, auf denen
 In den folgenen drei Methode wird dann festgehalten, dass wenn der Actor den Brick, die Plate oder das Hack berührt also auf ihm steht, boden = true ist, und somit keine Gravitationskraft wirkt. 
 
 <img width="454" alt="Bildschirmfoto 2019-04-10 um 19 07 02" src="https://user-images.githubusercontent.com/43174249/55898899-d7df5980-5bc3-11e9-9a8f-049d198645a2.png">
+
+Berührt der Held den Boden, muss er von seiner Startposition erneuert beginnen. Dies wird mit einer If Schleife programmiert. Außerdem wird public boolean onGround() in den Constructor geschrieben, weil hier gefragt wird, ob der Actor den Grund des Spiels berührt. 
+
+<img width="434" alt="Bildschirmfoto 2019-04-12 um 11 42 42" src="https://user-images.githubusercontent.com/43174249/56028287-1c7c0980-5d18-11e9-88c8-053f085af066.png">
 
 Um schlussendlich das Ende des Spiels zu programmieren, muss durch die Berührung von Fuss und Sausage das Schwein erzeugt werden. Dies wird durch eine If Methode zusammen mit einer setImage Methode realisiert. 
 
